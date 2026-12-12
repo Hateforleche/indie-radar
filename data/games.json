@@ -1,71 +1,10 @@
 {
-  "generatedAt": "2026-12-11T22:38:50.318Z",
+  "generatedAt": "2026-12-12T21:16:31.708Z",
   "stats": {
-    "steamIndiesLast30Days": 3525
+    "steamIndiesLast30Days": 3364
   },
   "steam": {
     "newThisWeek": [
-      {
-        "id": "steam:4164330",
-        "appid": "4164330",
-        "source": "steam",
-        "name": "Oomi’s Nook",
-        "url": "https://store.steampowered.com/app/4164330/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4164330/acd2a8827ad6a38f732333524d683e797aaeb95e/header.jpg?t=1796337473",
-        "releaseDate": "2026-12-05",
-        "releaseText": "5 Dec, 2026",
-        "price": "7,26€",
-        "discount": 25,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 100,
-        "reviewCount": 137,
-        "developers": [
-          "Find the Lamp Games"
-        ],
-        "publishers": [
-          "Find the Lamp Games"
-        ],
-        "genres": [
-          "Casual",
-          "Indie"
-        ],
-        "shortDescription": "Oomi’s Nook es un relajante y divertido juego de decoración con pegatinas. Decora una acogedora habitación con pegatinas dibujadas a mano siguiendo los diseños o ¡da rienda suelta a tu creatividad! Observa cómo la adorable familia Oomi vive tranquilamente en el mundo que tú creas.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4164330/acd2a8827ad6a38f732333524d683e797aaeb95e/header.jpg?t=1796337473",
-        "type": "game",
-        "shortDescriptionEn": "Oomi’s Nook is a cozy and relaxing sticker decor game. Decorate a little room with hand-drawn style stickers according to the drawing or unleash your creativity! Follow the lighthearted everyday life of the adorable Oomi family and watch them live leisurely in the world you create!",
-        "score": 0.9727
-      },
-      {
-        "id": "steam:5401810",
-        "appid": "5401810",
-        "source": "steam",
-        "name": "A Wasteland Full of Cats",
-        "url": "https://store.steampowered.com/app/5401810/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401810/c4f4202eafe6c07aec58c440a013115b991ace27/header.jpg?t=1796834718",
-        "releaseDate": "2026-12-09",
-        "releaseText": "9 Dec, 2026",
-        "price": "8,69€",
-        "discount": 0,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 100,
-        "reviewCount": 84,
-        "developers": [
-          "Devcats"
-        ],
-        "publishers": [
-          "Devcats"
-        ],
-        "genres": [
-          "Aventura",
-          "Casual",
-          "Indie"
-        ],
-        "shortDescription": "Explora un universo estilo Fallout en una aventura relajada en la que buscar objetos en un mundo abierto. Rescata a los amigos de Fofiño, explora lugares icónicos del Yermo, alíate con compañeros y usa tu Pip-Kitty para resolver misterios... gato a gato.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401810/c4f4202eafe6c07aec58c440a013115b991ace27/header.jpg?t=1796834718",
-        "type": "game",
-        "shortDescriptionEn": "Explore a Fallout inspired universe, in a cozy open-world hidden-object adventure. Rescue Fofiño’s missing friends, search iconic Wasteland locations, team up with companions, and use your Pip-Kitty to solve mysteries—one cat at a time.",
-        "score": 0.9563
-      },
       {
         "id": "steam:4150720",
         "appid": "4150720",
@@ -79,7 +18,7 @@
         "discount": 0,
         "reviewSummary": "Overwhelmingly Positive",
         "reviewPct": 96,
-        "reviewCount": 7770,
+        "reviewCount": 9024,
         "developers": [
           "Alliance Arts",
           "WHO YOU"
@@ -96,7 +35,69 @@
         "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1792768849",
         "type": "game",
         "shortDescriptionEn": "Face off in a Russian roulette drinking survival with a demon who'd kill for you—or kill you—where it's puke or be puked on for your soul. The more you drink, the more the rules break down, until it all spills into one hell of a night you'll never forget.",
-        "score": 0.9554
+        "score": 0.9558
+      },
+      {
+        "id": "steam:5401810",
+        "appid": "5401810",
+        "source": "steam",
+        "name": "A Wasteland Full of Cats",
+        "url": "https://store.steampowered.com/app/5401810/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401810/c4f4202eafe6c07aec58c440a013115b991ace27/header.jpg?t=1796834718",
+        "releaseDate": "2026-12-09",
+        "releaseText": "9 Dec, 2026",
+        "price": "8,69€",
+        "discount": 0,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 99,
+        "reviewCount": 103,
+        "developers": [
+          "Devcats"
+        ],
+        "publishers": [
+          "Devcats"
+        ],
+        "genres": [
+          "Aventura",
+          "Casual",
+          "Indie"
+        ],
+        "shortDescription": "Explora un universo estilo Fallout en una aventura relajada en la que buscar objetos en un mundo abierto. Rescata a los amigos de Fofiño, explora lugares icónicos del Yermo, alíate con compañeros y usa tu Pip-Kitty para resolver misterios... gato a gato.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401810/c4f4202eafe6c07aec58c440a013115b991ace27/header.jpg?t=1796834718",
+        "type": "game",
+        "shortDescriptionEn": "Explore a Fallout inspired universe, in a cozy open-world hidden-object adventure. Rescue Fofiño’s missing friends, search iconic Wasteland locations, team up with companions, and use your Pip-Kitty to solve mysteries—one cat at a time.",
+        "score": 0.9466
+      },
+      {
+        "id": "steam:4522410",
+        "appid": "4522410",
+        "source": "steam",
+        "name": "Ember Express",
+        "url": "https://store.steampowered.com/app/4522410/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/bd4724dd19b21629e471659ab742e31f56d9d805/header.jpg?t=1796752187",
+        "releaseDate": "2026-12-10",
+        "releaseText": "10 Dec, 2026",
+        "price": "6,11€",
+        "discount": 10,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 100,
+        "reviewCount": 59,
+        "developers": [
+          "plasmafall"
+        ],
+        "publishers": [
+          "WindField Games"
+        ],
+        "genres": [
+          "Aventura",
+          "Indie",
+          "Rol"
+        ],
+        "shortDescription": "Ember Express is a sci-fi light yuri narrative adventure. Step into the role of a junior researcher at megacorporation COSMIC, uncover the truth behind the \"Ember\" incident, and rekindle a buried memory with your mysterious superior.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/bd4724dd19b21629e471659ab742e31f56d9d805/header.jpg?t=1796752187",
+        "type": "game",
+        "shortDescriptionEn": "Ember Express is a sci-fi light yuri narrative adventure. Step into the role of a junior researcher at megacorporation COSMIC, uncover the truth behind the \"Ember\" incident, and rekindle a buried memory with your mysterious superior.",
+        "score": 0.9389
       },
       {
         "id": "steam:3284200",
@@ -110,8 +111,8 @@
         "price": "14,44€",
         "discount": 15,
         "reviewSummary": "Very Positive",
-        "reviewPct": 98,
-        "reviewCount": 208,
+        "reviewPct": 97,
+        "reviewCount": 225,
         "developers": [
           "Speldosa Interactive"
         ],
@@ -127,7 +128,37 @@
         "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284200/0e6265778c384c35c29de2f4464e4b114e9afc78/header.jpg?t=1796208069",
         "type": "game",
         "shortDescriptionEn": "Play as Pelle, a curious cleaner muri tasked with restoring an island back to life! Explore mysterious ruins, clean away corruption, befriend cute critters, collect sketches, and save the Wildwood’s nature spirit in this cozy cleaning-sim adventure!",
-        "score": 0.9505
+        "score": 0.9386
+      },
+      {
+        "id": "steam:5046430",
+        "appid": "5046430",
+        "source": "steam",
+        "name": "My Little Secret",
+        "url": "https://store.steampowered.com/app/5046430/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/0d6c9a6b131e6042c967963bb84974e2cca87b55/header.jpg?t=1796958032",
+        "releaseDate": "2026-12-10",
+        "releaseText": "10 Dec, 2026",
+        "price": "2,60€",
+        "discount": 10,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 100,
+        "reviewCount": 56,
+        "developers": [
+          "もえねるあめ"
+        ],
+        "publishers": [
+          "Waku Waku Games"
+        ],
+        "genres": [
+          "Aventura",
+          "Indie"
+        ],
+        "shortDescription": "It seems your classmate Tia wasn't expecting company and has a secret she's keen on keeping! Collect evidence and confront Tia to reveal what she's been hiding.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/0d6c9a6b131e6042c967963bb84974e2cca87b55/header.jpg?t=1796958032",
+        "type": "game",
+        "shortDescriptionEn": "It seems your classmate Tia wasn't expecting company and has a secret she's keen on keeping! Collect evidence and confront Tia to reveal what she's been hiding.",
+        "score": 0.9358
       },
       {
         "id": "steam:5484940",
@@ -142,7 +173,7 @@
         "discount": 15,
         "reviewSummary": "Very Positive",
         "reviewPct": 96,
-        "reviewCount": 243,
+        "reviewCount": 338,
         "developers": [
           "ALP Interactive"
         ],
@@ -159,129 +190,40 @@
         "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5484940/071ce51c0fd5cd68ef9b09c8abe68b09f3c116d7/header.jpg?t=1796566116",
         "type": "game",
         "shortDescriptionEn": "A football management game across 158 countries, 298 leagues, and 4,393 clubs. Shape tactics with live 2D analysis and coach before flare-lit stands. Live every side of football with shifting TV rights, academies abroad, office talks, social media, and TV punditry between jobs.",
-        "score": 0.9274
+        "score": 0.9334
       },
       {
-        "id": "steam:4314170",
-        "appid": "4314170",
+        "id": "steam:5427600",
+        "appid": "5427600",
         "source": "steam",
-        "name": "Jibbers",
-        "url": "https://store.steampowered.com/app/4314170/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/447da533993b3cc567b0101eedb90abb9edf827b/header.jpg?t=1795015412",
-        "releaseDate": "2026-12-06",
-        "releaseText": "6 Dec, 2026",
-        "price": "19,99€",
-        "discount": 20,
+        "name": "天平游戏2 Inner Scales 2",
+        "url": "https://store.steampowered.com/app/5427600/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427600/42e5500dfb5179d758a2c03ad19651e1cf96511a/header.jpg?t=1796797111",
+        "releaseDate": "2026-12-11",
+        "releaseText": "11 Dec, 2026",
+        "price": "6,62€",
+        "discount": 15,
         "reviewSummary": "Very Positive",
-        "reviewPct": 93,
-        "reviewCount": 521,
+        "reviewPct": 95,
+        "reviewCount": 367,
         "developers": [
-          "Leander Edler-Golla"
+          "MYSTERY CROWN"
         ],
         "publishers": [
-          "GWorks"
-        ],
-        "genres": [
-          "Indie",
-          "Simuladores",
-          "Deportes"
-        ],
-        "shortDescription": "Physics-driven ski game with fully simulated bodies and flexible skis. No trick buttons. Control, timing, and motion earn every move. Full customization, tunable physics, community maps, multiplayer.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/447da533993b3cc567b0101eedb90abb9edf827b/header.jpg?t=1795015412",
-        "type": "game",
-        "shortDescriptionEn": "Physics-driven ski game with fully simulated bodies and flexible skis. No trick buttons. Control, timing, and motion earn every move. Full customization, tunable physics, community maps, multiplayer.",
-        "score": 0.9048
-      },
-      {
-        "id": "steam:4522410",
-        "appid": "4522410",
-        "source": "steam",
-        "name": "Ember Express",
-        "url": "https://store.steampowered.com/app/4522410/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/bd4724dd19b21629e471659ab742e31f56d9d805/header.jpg?t=1796752187",
-        "releaseDate": "2026-12-10",
-        "releaseText": "10 Dec, 2026",
-        "price": "6,11€",
-        "discount": 10,
-        "reviewSummary": "Positive",
-        "reviewPct": 100,
-        "reviewCount": 32,
-        "developers": [
-          "plasmafall"
-        ],
-        "publishers": [
-          "WindField Games"
+          "MYSTERY CROWN"
         ],
         "genres": [
           "Aventura",
+          "Casual",
           "Indie",
-          "Rol"
+          "Rol",
+          "Simuladores"
         ],
-        "shortDescription": "Ember Express is a sci-fi light yuri narrative adventure. Step into the role of a junior researcher at megacorporation COSMIC, uncover the truth behind the \"Ember\" incident, and rekindle a buried memory with your mysterious superior.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/bd4724dd19b21629e471659ab742e31f56d9d805/header.jpg?t=1796752187",
+        "shortDescription": "Inner Scales 2 is a first‑person immersive FMV. You act as Zhang Cheng, secretly probing the sinister conspiracy behind the Xinyuan website. Join thirteen female leads in multiple brutal challenge rounds. Your choices trigger branching narratives, unlocking unique endings with different heroines.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427600/42e5500dfb5179d758a2c03ad19651e1cf96511a/header.jpg?t=1796797111",
         "type": "game",
-        "shortDescriptionEn": "Ember Express is a sci-fi light yuri narrative adventure. Step into the role of a junior researcher at megacorporation COSMIC, uncover the truth behind the \"Ember\" incident, and rekindle a buried memory with your mysterious superior.",
-        "score": 0.8928
-      },
-      {
-        "id": "steam:4168190",
-        "appid": "4168190",
-        "source": "steam",
-        "name": "Crimson Banner: War of Liberation",
-        "url": "https://store.steampowered.com/app/4168190/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4168190/e57d87aa1c322a46d091b4a1c71636973a06583c/header_spanish.jpg?t=1796330241",
-        "releaseDate": "2026-12-06",
-        "releaseText": "6 Dec, 2026",
-        "price": "9,69€",
-        "discount": 0,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 92,
-        "reviewCount": 416,
-        "developers": [
-          "赤旗制作组"
-        ],
-        "publishers": [
-          "赤旗制作组"
-        ],
-        "genres": [
-          "Simuladores",
-          "Estrategia"
-        ],
-        "shortDescription": "Toma el mando del Ejército Popular de Liberación de China. Recorre las campañas de la Guerra de Liberación, derrota a las fuerzas reaccionarias del Guomindang y lucha por la liberación de toda China en combates por turnos sobre un mapa hexagonal.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4168190/e57d87aa1c322a46d091b4a1c71636973a06583c/header_spanish.jpg?t=1796330241",
-        "type": "game",
-        "shortDescriptionEn": "Command the Chinese People’s Liberation Army in the War of Liberation. Fight the campaigns turn by turn on a hex map, defeat the reactionary forces of the Kuomintang and fight for the liberation of all China.",
-        "score": 0.8899
-      },
-      {
-        "id": "steam:5046430",
-        "appid": "5046430",
-        "source": "steam",
-        "name": "My Little Secret",
-        "url": "https://store.steampowered.com/app/5046430/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/0d6c9a6b131e6042c967963bb84974e2cca87b55/header.jpg?t=1796958032",
-        "releaseDate": "2026-12-10",
-        "releaseText": "10 Dec, 2026",
-        "price": "2,60€",
-        "discount": 10,
-        "reviewSummary": "Positive",
-        "reviewPct": 100,
-        "reviewCount": 31,
-        "developers": [
-          "もえねるあめ"
-        ],
-        "publishers": [
-          "Waku Waku Games"
-        ],
-        "genres": [
-          "Aventura",
-          "Indie"
-        ],
-        "shortDescription": "It seems your classmate Tia wasn't expecting company and has a secret she's keen on keeping! Collect evidence and confront Tia to reveal what she's been hiding.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5046430/0d6c9a6b131e6042c967963bb84974e2cca87b55/header.jpg?t=1796958032",
-        "type": "game",
-        "shortDescriptionEn": "It seems your classmate Tia wasn't expecting company and has a secret she's keen on keeping! Collect evidence and confront Tia to reveal what she's been hiding.",
-        "score": 0.8897
+        "shortDescriptionEn": "Inner Scales 2 is a first‑person immersive FMV. You act as Zhang Cheng, secretly probing the sinister conspiracy behind the Xinyuan website. Join thirteen female leads in multiple brutal challenge rounds. Your choices trigger branching narratives, unlocking unique endings with different heroines.",
+        "score": 0.9227
       },
       {
         "id": "steam:5643690",
@@ -295,8 +237,8 @@
         "price": "6,78€",
         "discount": 30,
         "reviewSummary": "Very Positive",
-        "reviewPct": 95,
-        "reviewCount": 102,
+        "reviewPct": 96,
+        "reviewCount": 149,
         "developers": [
           "Rischer Kriebl"
         ],
@@ -312,7 +254,194 @@
         "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5643690/b7ee1fba1417698f3361ab6de92b1e2448ba5dfc/header.jpg?t=1796998492",
         "type": "game",
         "shortDescriptionEn": "High-speed racing through traffic, against the clock or with up to 12 players. Find the best line and avoid collisions that end your run. Restart instantly and go again.",
-        "score": 0.889
+        "score": 0.9153
+      },
+      {
+        "id": "steam:4314170",
+        "appid": "4314170",
+        "source": "steam",
+        "name": "Jibbers",
+        "url": "https://store.steampowered.com/app/4314170/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/447da533993b3cc567b0101eedb90abb9edf827b/header.jpg?t=1795015412",
+        "releaseDate": "2026-12-06",
+        "releaseText": "6 Dec, 2026",
+        "price": "19,99€",
+        "discount": 20,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 93,
+        "reviewCount": 582,
+        "developers": [
+          "Leander Edler-Golla"
+        ],
+        "publishers": [
+          "GWorks"
+        ],
+        "genres": [
+          "Indie",
+          "Simuladores",
+          "Deportes"
+        ],
+        "shortDescription": "Physics-driven ski game with fully simulated bodies and flexible skis. No trick buttons. Control, timing, and motion earn every move. Full customization, tunable physics, community maps, multiplayer.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4314170/447da533993b3cc567b0101eedb90abb9edf827b/header.jpg?t=1795015412",
+        "type": "game",
+        "shortDescriptionEn": "Physics-driven ski game with fully simulated bodies and flexible skis. No trick buttons. Control, timing, and motion earn every move. Full customization, tunable physics, community maps, multiplayer.",
+        "score": 0.9063
+      },
+      {
+        "id": "steam:5433480",
+        "appid": "5433480",
+        "source": "steam",
+        "name": "The Lords Next Door",
+        "url": "https://store.steampowered.com/app/5433480/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5433480/0218e6266143b6507221f543eea4a36d2f027315/header.jpg?t=1796982246",
+        "releaseDate": "2026-12-11",
+        "releaseText": "11 Dec, 2026",
+        "price": "Gratis",
+        "discount": 0,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 97,
+        "reviewCount": 71,
+        "developers": [
+          "NN STUDIO"
+        ],
+        "publishers": [
+          "NN STUDIO"
+        ],
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simuladores",
+          "Estrategia",
+          "Free to Play"
+        ],
+        "shortDescription": "Retired lords share one quiet valley—nobody raids while you sleep. Build a storybook town so welcoming that orc, elf, undead, and dragon heroes move in on their own—never from gacha. Garden, fish, cook, swap gifts with real neighbors, and rally together when monsters knock.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5433480/0218e6266143b6507221f543eea4a36d2f027315/header.jpg?t=1796982246",
+        "type": "game",
+        "shortDescriptionEn": "Retired lords share one quiet valley—nobody raids while you sleep. Build a storybook town so welcoming that orc, elf, undead, and dragon heroes move in on their own—never from gacha. Garden, fish, cook, swap gifts with real neighbors, and rally together when monsters knock.",
+        "score": 0.9003
+      },
+      {
+        "id": "steam:4484810",
+        "appid": "4484810",
+        "source": "steam",
+        "name": "Winter Whiskers",
+        "url": "https://store.steampowered.com/app/4484810/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4484810/18355a2a61395448d71121f406256e99a142d805/header.jpg?t=1796854831",
+        "releaseDate": "2026-12-09",
+        "releaseText": "9 Dec, 2026",
+        "price": "4,79€",
+        "discount": 20,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 97,
+        "reviewCount": 70,
+        "developers": [
+          "Mango Leaf Games"
+        ],
+        "publishers": [
+          "Mango Leaf Games"
+        ],
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simuladores"
+        ],
+        "shortDescription": "In this short, cozy snow-cleaning adventure, help bring Winterlight Harbor back to life after a sudden blizzard! Vacuum up snow, turn it into steam, and power the town. Melt icy paths, help your neighbors, and prepare for the Winter Festival!",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4484810/18355a2a61395448d71121f406256e99a142d805/header.jpg?t=1796854831",
+        "type": "game",
+        "shortDescriptionEn": "In this short, cozy snow-cleaning adventure, help bring Winterlight Harbor back to life after a sudden blizzard! Vacuum up snow, turn it into steam, and power the town. Melt icy paths, help your neighbors, and prepare for the Winter Festival!",
+        "score": 0.8996
+      },
+      {
+        "id": "steam:4168190",
+        "appid": "4168190",
+        "source": "steam",
+        "name": "Crimson Banner: War of Liberation",
+        "url": "https://store.steampowered.com/app/4168190/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4168190/e57d87aa1c322a46d091b4a1c71636973a06583c/header_spanish.jpg?t=1796330241",
+        "releaseDate": "2026-12-06",
+        "releaseText": "6 Dec, 2026",
+        "price": "9,69€",
+        "discount": 0,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 92,
+        "reviewCount": 451,
+        "developers": [
+          "赤旗制作组"
+        ],
+        "publishers": [
+          "赤旗制作组"
+        ],
+        "genres": [
+          "Simuladores",
+          "Estrategia"
+        ],
+        "shortDescription": "Toma el mando del Ejército Popular de Liberación de China. Recorre las campañas de la Guerra de Liberación, derrota a las fuerzas reaccionarias del Guomindang y lucha por la liberación de toda China en combates por turnos sobre un mapa hexagonal.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4168190/e57d87aa1c322a46d091b4a1c71636973a06583c/header_spanish.jpg?t=1796330241",
+        "type": "game",
+        "shortDescriptionEn": "Command the Chinese People’s Liberation Army in the War of Liberation. Fight the campaigns turn by turn on a hex map, defeat the reactionary forces of the Kuomintang and fight for the liberation of all China.",
+        "score": 0.8913
+      },
+      {
+        "id": "steam:3123420",
+        "appid": "3123420",
+        "source": "steam",
+        "name": "Navigator Project",
+        "url": "https://store.steampowered.com/app/3123420/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3123420/f0677d3c8f3243a028235824165e6c7de57a4f9c/header.jpg?t=1796569624",
+        "releaseDate": "2026-12-08",
+        "releaseText": "8 Dec, 2026",
+        "price": "10,79€",
+        "discount": 20,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 93,
+        "reviewCount": 221,
+        "developers": [
+          "KATOR Game Studio"
+        ],
+        "publishers": [
+          "KATOR Game Studio"
+        ],
+        "genres": [
+          "Acción",
+          "Indie"
+        ],
+        "shortDescription": "Un roguelite de disparos con doble stick, bullet hell y Navegantes de estilo anime. Esquiva ráfagas, combina armas y mejoras, explora rutas ramificadas y enfréntate a jefes enormes. Evoluciona a tus Navegantes para desbloquear nuevas formas e historias.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3123420/f0677d3c8f3243a028235824165e6c7de57a4f9c/header.jpg?t=1796569624",
+        "type": "game",
+        "shortDescriptionEn": "A twin-stick bullet hell roguelite with anime-style Navigators to meet and evolve. Dodge barrages, combine weapons and upgrades, chart branching routes, and take on massive bosses. Unlock new Navigator forms and discover their stories.",
+        "score": 0.8885
+      },
+      {
+        "id": "steam:2659460",
+        "appid": "2659460",
+        "source": "steam",
+        "name": "Blood of Rome",
+        "url": "https://store.steampowered.com/app/2659460/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/0800d4eae4fff319e49940c3dc4f943f8f47df1e/header.jpg?t=1795740378",
+        "releaseDate": "2026-12-08",
+        "releaseText": "8 Dec, 2026",
+        "price": "8,72€",
+        "discount": 10,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 92,
+        "reviewCount": 371,
+        "developers": [
+          "Pixelatus"
+        ],
+        "publishers": [
+          "Pixelatus"
+        ],
+        "genres": [
+          "Acción",
+          "Indie",
+          "Rol",
+          "Estrategia"
+        ],
+        "shortDescription": "Lidera una legión romana entre hordas enemigas en un survivors-like donde cada subida de nivel suma un nuevo soldado. Haz evolucionar a tus tropas, fortalece a tu general y forja un ejército imparable. Conquista por Roma.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/0800d4eae4fff319e49940c3dc4f943f8f47df1e/header.jpg?t=1795740378",
+        "type": "game",
+        "shortDescriptionEn": "Lead a Roman legion through enemy hordes in a survivors-like where every level-up adds a new soldier. Evolve your troops, strengthen your general, and build an unstoppable army. Conquer for Rome.",
+        "score": 0.8879
       },
       {
         "id": "steam:5330960",
@@ -345,129 +474,67 @@
         "score": 0.8865
       },
       {
-        "id": "steam:2659460",
-        "appid": "2659460",
+        "id": "steam:4873130",
+        "appid": "4873130",
         "source": "steam",
-        "name": "Blood of Rome",
-        "url": "https://store.steampowered.com/app/2659460/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/0800d4eae4fff319e49940c3dc4f943f8f47df1e/header.jpg?t=1795740378",
-        "releaseDate": "2026-12-08",
-        "releaseText": "8 Dec, 2026",
-        "price": "8,72€",
+        "name": "MMOS: MMO Simulator",
+        "url": "https://store.steampowered.com/app/4873130/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4873130/bf22e7b803782430c50d9fabd553aeb0627ff1f6/header.jpg?t=1797008368",
+        "releaseDate": "2026-12-11",
+        "releaseText": "11 Dec, 2026",
+        "price": "8,99€",
         "discount": 10,
         "reviewSummary": "Very Positive",
-        "reviewPct": 92,
-        "reviewCount": 315,
-        "developers": [
-          "Pixelatus"
-        ],
-        "publishers": [
-          "Pixelatus"
-        ],
-        "genres": [
-          "Acción",
-          "Indie",
-          "Rol",
-          "Estrategia"
-        ],
-        "shortDescription": "Lidera una legión romana entre hordas enemigas en un survivors-like donde cada subida de nivel suma un nuevo soldado. Haz evolucionar a tus tropas, fortalece a tu general y forja un ejército imparable. Conquista por Roma.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/0800d4eae4fff319e49940c3dc4f943f8f47df1e/header.jpg?t=1795740378",
-        "type": "game",
-        "shortDescriptionEn": "Lead a Roman legion through enemy hordes in a survivors-like where every level-up adds a new soldier. Evolve your troops, strengthen your general, and build an unstoppable army. Conquer for Rome.",
-        "score": 0.8847
-      },
-      {
-        "id": "steam:3123420",
-        "appid": "3123420",
-        "source": "steam",
-        "name": "Navigator Project",
-        "url": "https://store.steampowered.com/app/3123420/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3123420/f0677d3c8f3243a028235824165e6c7de57a4f9c/header.jpg?t=1796569624",
-        "releaseDate": "2026-12-08",
-        "releaseText": "8 Dec, 2026",
-        "price": "10,79€",
-        "discount": 20,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 92,
-        "reviewCount": 195,
-        "developers": [
-          "KATOR Game Studio"
-        ],
-        "publishers": [
-          "KATOR Game Studio"
-        ],
-        "genres": [
-          "Acción",
-          "Indie"
-        ],
-        "shortDescription": "Un roguelite de disparos con doble stick, bullet hell y Navegantes de estilo anime. Esquiva ráfagas, combina armas y mejoras, explora rutas ramificadas y enfréntate a jefes enormes. Evoluciona a tus Navegantes para desbloquear nuevas formas e historias.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3123420/f0677d3c8f3243a028235824165e6c7de57a4f9c/header.jpg?t=1796569624",
-        "type": "game",
-        "shortDescriptionEn": "A twin-stick bullet hell roguelite with anime-style Navigators to meet and evolve. Dodge barrages, combine weapons and upgrades, chart branching routes, and take on massive bosses. Unlock new Navigator forms and discover their stories.",
-        "score": 0.8733
-      },
-      {
-        "id": "steam:4484810",
-        "appid": "4484810",
-        "source": "steam",
-        "name": "Winter Whiskers",
-        "url": "https://store.steampowered.com/app/4484810/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4484810/18355a2a61395448d71121f406256e99a142d805/header.jpg?t=1796854831",
-        "releaseDate": "2026-12-09",
-        "releaseText": "9 Dec, 2026",
-        "price": "4,79€",
-        "discount": 20,
-        "reviewSummary": "Very Positive",
         "reviewPct": 96,
-        "reviewCount": 54,
+        "reviewCount": 58,
         "developers": [
-          "Mango Leaf Games"
+          "SwiftSync"
         ],
         "publishers": [
-          "Mango Leaf Games"
+          "SwiftSync"
         ],
         "genres": [
           "Casual",
           "Indie",
           "Simuladores"
         ],
-        "shortDescription": "In this short, cozy snow-cleaning adventure, help bring Winterlight Harbor back to life after a sudden blizzard! Vacuum up snow, turn it into steam, and power the town. Melt icy paths, help your neighbors, and prepare for the Winter Festival!",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4484810/18355a2a61395448d71121f406256e99a142d805/header.jpg?t=1796854831",
+        "shortDescription": "Crea, gestiona y juega a tu propio MMO de fantasía en un simulador para un jugador. Diseña el mundo, las clases, el botín y las bandas; aventureros simulados juegan, fundan hermandades y buscan botín raro. Mantenlos suscritos, entra con tu personaje y comparte tu MMO en Workshop de Steam.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4873130/bf22e7b803782430c50d9fabd553aeb0627ff1f6/header.jpg?t=1797008368",
         "type": "game",
-        "shortDescriptionEn": "In this short, cozy snow-cleaning adventure, help bring Winterlight Harbor back to life after a sudden blizzard! Vacuum up snow, turn it into steam, and power the town. Melt icy paths, help your neighbors, and prepare for the Winter Festival!",
-        "score": 0.8704
+        "shortDescriptionEn": "Build, run and play your own fantasy MMO in a single-player management sim. Design the world, classes, loot and raids, then watch simulated adventurers play, form guilds and chase rare drops. Keep them subscribed, log in as a character yourself, and share your MMO on the Steam Workshop.",
+        "score": 0.8748
       },
       {
-        "id": "steam:5002300",
-        "appid": "5002300",
+        "id": "steam:4868800",
+        "appid": "4868800",
         "source": "steam",
-        "name": "My Otaku Girlfriend",
-        "url": "https://store.steampowered.com/app/5002300/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002300/fb3a14c1b3bc7f6d855c37c68c17b45f1b23832e/header.jpg?t=1796181797",
-        "releaseDate": "2026-12-05",
-        "releaseText": "5 Dec, 2026",
-        "price": "3,91€",
-        "discount": 20,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 92,
-        "reviewCount": 114,
+        "name": "Abyss Haul",
+        "url": "https://store.steampowered.com/app/4868800/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868800/01bef5bf44016a842a6c7bba3e584a3c515a0fc5/header.jpg?t=1796836167",
+        "releaseDate": "2026-12-09",
+        "releaseText": "9 Dec, 2026",
+        "price": "4,40€",
+        "discount": 10,
+        "reviewSummary": "Positive",
+        "reviewPct": 97,
+        "reviewCount": 39,
         "developers": [
-          " FallingDay"
+          "ArtlogicGames"
         ],
         "publishers": [
-          "YOZAKURA "
+          "ArtlogicGames",
+          "Zero Stress"
         ],
         "genres": [
           "Casual",
           "Indie",
-          "Rol",
-          "Estrategia"
+          "Simuladores"
         ],
-        "shortDescription": "Yuuichi’s anime club has finally joined the doujin event “Comiko.” To celebrate, the members hold a party. Yuuichi plans to confess his feelings to Maki, but when the “King’s Game” begins, the night takes a dark turn. Kaito, a newcomer, seems to have a hidden agenda, putting Maki in danger...",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5002300/fb3a14c1b3bc7f6d855c37c68c17b45f1b23832e/header.jpg?t=1796181797",
+        "shortDescription": "A relaxing incremental fishing simulation, until you dive too deep. Catch fish, sell haul, and upgrade your gear as you descend through glowing waters. Track down legendary creatures, explore increasingly strange depths, collect absurd treasures. It's just a game, no real animal were harmed.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868800/01bef5bf44016a842a6c7bba3e584a3c515a0fc5/header.jpg?t=1796836167",
         "type": "game",
-        "shortDescriptionEn": "Yuuichi’s anime club has finally joined the doujin event “Comiko.” To celebrate, the members hold a party. Yuuichi plans to confess his feelings to Maki, but when the “King’s Game” begins, the night takes a dark turn. Kaito, a newcomer, seems to have a hidden agenda, putting Maki in danger...",
-        "score": 0.8554
+        "shortDescriptionEn": "A relaxing incremental fishing simulation, until you dive too deep. Catch fish, sell haul, and upgrade your gear as you descend through glowing waters. Track down legendary creatures, explore increasingly strange depths, collect absurd treasures. It's just a game, no real animal were harmed.",
+        "score": 0.8616
       },
       {
         "id": "steam:5032360",
@@ -482,7 +549,7 @@
         "discount": 0,
         "reviewSummary": "Positive",
         "reviewPct": 100,
-        "reviewCount": 21,
+        "reviewCount": 22,
         "developers": [
           "TheTallLeaf"
         ],
@@ -498,38 +565,68 @@
         "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5032360/ff5f1779a5c3dea6ed9779c9df4a50696b025631/header.jpg?t=1796839520",
         "type": "game",
         "shortDescriptionEn": "Dronerush is an idle, incremental strategy game about discovering drone synergies and mining ore.",
-        "score": 0.8454
+        "score": 0.8513
       },
       {
-        "id": "steam:5618230",
-        "appid": "5618230",
+        "id": "steam:5478190",
+        "appid": "5478190",
         "source": "steam",
-        "name": "SNOWBALLZ",
-        "url": "https://store.steampowered.com/app/5618230/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/b75dfd6c4c9414aa3e5d33e4c9824bc4249c18f5/header.jpg?t=1796366628",
-        "releaseDate": "2026-12-10",
-        "releaseText": "10 Dec, 2026",
-        "price": "5,84€",
-        "discount": 25,
-        "reviewSummary": "Positive",
-        "reviewPct": 95,
-        "reviewCount": 44,
+        "name": "DeCube",
+        "url": "https://store.steampowered.com/app/5478190/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/ae869f74cd3230858932e432a27a0a2be609127a/header.jpg?t=1796994578",
+        "releaseDate": "2026-12-11",
+        "releaseText": "11 Dec, 2026",
+        "price": "4,94€",
+        "discount": 10,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 92,
+        "reviewCount": 94,
         "developers": [
-          "MOROZ GAMES"
+          "BiteMe Games"
         ],
         "publishers": [
-          "MOROZ GAMES"
+          "BiteMe Games"
+        ],
+        "genres": [
+          "Indie",
+          "Simuladores"
+        ],
+        "shortDescription": "Un nostálgico juego incremental en el que minas planetas enteros hasta el núcleo. Cava, mejora y contrata mineros para descubrir los secretos que yacen en las profundidades…",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5478190/ae869f74cd3230858932e432a27a0a2be609127a/header.jpg?t=1796994578",
+        "type": "game",
+        "shortDescriptionEn": "A nostalgic incremental game where you mine whole planets down to their core. Dig, upgrade and hire workers to uncover the secrets that lie beneath...",
+        "score": 0.8473
+      },
+      {
+        "id": "steam:5528750",
+        "appid": "5528750",
+        "source": "steam",
+        "name": "Zumba - The Dragon's Marble Trial",
+        "url": "https://store.steampowered.com/app/5528750/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528750/36294b0493717f47a7d86393c21249b980d620ff/header.jpg?t=1796985602",
+        "releaseDate": "2026-12-11",
+        "releaseText": "11 Dec, 2026",
+        "price": "3,74€",
+        "discount": 25,
+        "reviewSummary": "Positive",
+        "reviewPct": 100,
+        "reviewCount": 21,
+        "developers": [
+          "EpiXR Games UG"
+        ],
+        "publishers": [
+          "EpiXR Games UG"
         ],
         "genres": [
           "Acción",
           "Casual",
           "Indie"
         ],
-        "shortDescription": "Guerra de bolas de nieve online con tus colegas, entre gritos y risas. Haz una bola, lánzala, esquiva la que viene y tira a tus colegas del tejado a la calle nevada. Todos contra todos, duelo por equipos y Hold the Fort. ¿Nadie conectado? Calienta con los bots.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5618230/b75dfd6c4c9414aa3e5d33e4c9824bc4249c18f5/header.jpg?t=1796366628",
+        "shortDescription": "The dragon’s marbles are rolling—only you can stop them! In Zumba – The Dragon’s Marble Trial, shoot, match, and explode marbles before they reach the end. Unleash draconic power-ups, and blaze through mythical worlds. Grab your fire-breath and let the marble-matching magic begin!",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5528750/36294b0493717f47a7d86393c21249b980d620ff/header.jpg?t=1796985602",
         "type": "game",
-        "shortDescriptionEn": "Snowball fights with your friends — online, loud and completely ridiculous. Pack, throw, dodge, and smack your buddies off rooftops across snowy city streets. Deathmatch, Team Deathmatch and Hold the Fort. No friends online? Warm up against bots.",
-        "score": 0.8423
+        "shortDescriptionEn": "The dragon’s marbles are rolling—only you can stop them! In Zumba – The Dragon’s Marble Trial, shoot, match, and explode marbles before they reach the end. Unleash draconic power-ups, and blaze through mythical worlds. Grab your fire-breath and let the marble-matching magic begin!",
+        "score": 0.8454
       },
       {
         "id": "steam:5324080",
@@ -564,6 +661,40 @@
         "score": 0.8402
       },
       {
+        "id": "steam:3753100",
+        "appid": "3753100",
+        "source": "steam",
+        "name": "Drift.Wav II",
+        "url": "https://store.steampowered.com/app/3753100/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753100/90b59c3b0c1434acb8e60302bf95cb2a977b32aa/header.jpg?t=1796695313",
+        "releaseDate": "2026-12-07",
+        "releaseText": "7 Dec, 2026",
+        "price": "Gratis",
+        "discount": 0,
+        "reviewSummary": "Positive",
+        "reviewPct": 100,
+        "reviewCount": 20,
+        "developers": [
+          "Matthew Weston"
+        ],
+        "publishers": [
+          "ATR"
+        ],
+        "genres": [
+          "Acción",
+          "Aventura",
+          "Casual",
+          "Indie",
+          "Carreras",
+          "Free to Play"
+        ],
+        "shortDescription": "Drift.Wav II - a synth-wave inspired drifting game that does not attempt to emulate actual drifting mechanics. But more serve as a fun game to slide around in single-player or multiplayer with over 200 car options, work your way to the top of our many leader-board's.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3753100/90b59c3b0c1434acb8e60302bf95cb2a977b32aa/header.jpg?t=1796695313",
+        "type": "game",
+        "shortDescriptionEn": "Drift.Wav II - a synth-wave inspired drifting game that does not attempt to emulate actual drifting mechanics. But more serve as a fun game to slide around in single-player or multiplayer with over 200 car options, work your way to the top of our many leader-board's.",
+        "score": 0.8389
+      },
+      {
         "id": "steam:5571410",
         "appid": "5571410",
         "source": "steam",
@@ -575,8 +706,8 @@
         "price": "8,72€",
         "discount": 10,
         "reviewSummary": "Very Positive",
-        "reviewPct": 92,
-        "reviewCount": 80,
+        "reviewPct": 91,
+        "reviewCount": 102,
         "developers": [
           "Loktar"
         ],
@@ -594,166 +725,38 @@
         "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5571410/af923f9cbe0500d1aaf3dbd071d876323a22204d/header.jpg?t=1796540676",
         "type": "game",
         "shortDescriptionEn": "A sandbox of battles up to 1,000 men where every soldier thinks for himself. Pick any army from any era, from Roman legions to orcs to sci-fi squads, set them on any field, then watch the lines hold and break, or take control of one man and fight it yourself.",
-        "score": 0.8396
+        "score": 0.8386
       },
       {
-        "id": "steam:5162770",
-        "appid": "5162770",
+        "id": "steam:2547010",
+        "appid": "2547010",
         "source": "steam",
-        "name": "Summer for ANT",
-        "url": "https://store.steampowered.com/app/5162770/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5162770/1f2c820bd9f7fc9a8b569320a80e6f067477e082/header.jpg?t=1796723242",
-        "releaseDate": "2026-12-08",
-        "releaseText": "8 Dec, 2026",
-        "price": "3,91€",
-        "discount": 20,
-        "reviewSummary": "Positive",
-        "reviewPct": 95,
-        "reviewCount": 42,
-        "developers": [
-          "Team K6"
-        ],
-        "publishers": [
-          "Rogue Duck Interactive",
-          "Gamersky Games"
-        ],
-        "genres": [
-          "Casual",
-          "Simuladores"
-        ],
-        "shortDescription": "¡Despierta! Se acerca el invierno y la comida está esparcida por todas partes. Recógela: la colonia necesita calorías y tú eres su única esperanza.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5162770/1f2c820bd9f7fc9a8b569320a80e6f067477e082/header.jpg?t=1796723242",
-        "type": "game",
-        "shortDescriptionEn": "Winter is coming; gather the food scattered around. A cozy job simulator where you play as an ANT. The colony needs calories, and you're their only hope. Lead your colony, hire other ants, unlock upgrades, and collect all the food in 8 different areas to make the summer a breeze!",
-        "score": 0.8388
-      },
-      {
-        "id": "steam:5458740",
-        "appid": "5458740",
-        "source": "steam",
-        "name": "DataCenter Tycoon",
-        "url": "https://store.steampowered.com/app/5458740/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458740/4757c6afc77e23dcaf083f1cd8d0662499523806/header.jpg?t=1796511752",
-        "releaseDate": "2026-12-10",
-        "releaseText": "10 Dec, 2026",
-        "price": "6,29€",
-        "discount": 40,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 91,
-        "reviewCount": 95,
-        "developers": [
-          "BaquDev"
-        ],
-        "publishers": [
-          "BaquDev"
-        ],
-        "genres": [
-          "Casual",
-          "Indie",
-          "Simuladores",
-          "Estrategia"
-        ],
-        "shortDescription": "Crea tu centro de datos, de un rack en un garaje a una nave llena del hardware más puntero. Conecta a mano energía, refrigeración y red, mantén las máquinas en marcha, desarrolla productos, mina cripto, lanza tu plataforma de IA o alquila potencia de cálculo. Solo o en cooperativo online hasta 4.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5458740/4757c6afc77e23dcaf083f1cd8d0662499523806/header.jpg?t=1796511752",
-        "type": "game",
-        "shortDescriptionEn": "Build your own data center, from a single garage rack to a hall full of cutting-edge hardware. Wire power, cooling and network by hand, keep machines running, develop products, mine crypto, launch your own AI platform or rent out computing power. Solo or in online co-op with up to three friends.",
-        "score": 0.8354
-      },
-      {
-        "id": "steam:2886090",
-        "appid": "2886090",
-        "source": "steam",
-        "name": "Novice Dungeon Master",
-        "url": "https://store.steampowered.com/app/2886090/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2886090/3d27e6bac55937593196cb3851e1d32dd55fd28e/header_alt_assets_0.jpg?t=1796697595",
+        "name": "Mik",
+        "url": "https://store.steampowered.com/app/2547010/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/bb45b965274208663aa6d5ed0da252ee4de0eb6a/header.jpg?t=1795684212",
         "releaseDate": "2026-12-07",
         "releaseText": "7 Dec, 2026",
-        "price": "8,84€",
-        "discount": 25,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 89,
-        "reviewCount": 164,
-        "developers": [
-          "LazyCnD"
-        ],
-        "publishers": [
-          "LazyCnD"
-        ],
-        "genres": [
-          "Casual",
-          "Indie",
-          "Rol",
-          "Simuladores",
-          "Estrategia"
-        ],
-        "shortDescription": "Un simulador de gestión de mazmorras en un mundo de fantasía lleno de aventureros. Conviértete en el maestro de la Mazmorra para Novatos. ¿Un destino popular para aventureros o una trampa mortal llena de monstruos? Tú decides. Pero toda decisión tiene un precio. ¿Qué final le espera a tu mazmorra?",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2886090/3d27e6bac55937593196cb3851e1d32dd55fd28e/header_alt_assets_0.jpg?t=1796697595",
-        "type": "game",
-        "shortDescriptionEn": "A dungeon management sim in a fantasy world of adventurers and dungeons. Become master of the Novice Dungeon and run it your way. A popular dungeon adventurers flock to, or a deadly one full of monsters and traps? The choice is yours. But every choice has a price. What ending awaits your dungeon?",
-        "score": 0.8329
-      },
-      {
-        "id": "steam:4868800",
-        "appid": "4868800",
-        "source": "steam",
-        "name": "Abyss Haul",
-        "url": "https://store.steampowered.com/app/4868800/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868800/01bef5bf44016a842a6c7bba3e584a3c515a0fc5/header.jpg?t=1796836167",
-        "releaseDate": "2026-12-09",
-        "releaseText": "9 Dec, 2026",
-        "price": "4,40€",
+        "price": "8,72€",
         "discount": 10,
-        "reviewSummary": "Positive",
-        "reviewPct": 96,
-        "reviewCount": 33,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 88,
+        "reviewCount": 272,
         "developers": [
-          "ArtlogicGames"
+          "Stefaaan06"
         ],
         "publishers": [
-          "ArtlogicGames",
-          "Zero Stress"
-        ],
-        "genres": [
-          "Casual",
-          "Indie",
-          "Simuladores"
-        ],
-        "shortDescription": "A relaxing incremental fishing simulation, until you dive too deep. Catch fish, sell haul, and upgrade your gear as you descend through glowing waters. Track down legendary creatures, explore increasingly strange depths, collect absurd treasures. It's just a game, no real animal were harmed.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4868800/01bef5bf44016a842a6c7bba3e584a3c515a0fc5/header.jpg?t=1796836167",
-        "type": "game",
-        "shortDescriptionEn": "A relaxing incremental fishing simulation, until you dive too deep. Catch fish, sell haul, and upgrade your gear as you descend through glowing waters. Track down legendary creatures, explore increasingly strange depths, collect absurd treasures. It's just a game, no real animal were harmed.",
-        "score": 0.8326
-      },
-      {
-        "id": "steam:4430580",
-        "appid": "4430580",
-        "source": "steam",
-        "name": "But in briefs",
-        "url": "https://store.steampowered.com/app/4430580/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4430580/1819bfe5ed8978fb6a9498b339a4470d1b22e6ad/header.jpg?t=1796723157",
-        "releaseDate": "2026-12-08",
-        "releaseText": "8 Dec, 2026",
-        "price": "3,89€",
-        "discount": 0,
-        "reviewSummary": "Positive",
-        "reviewPct": 100,
-        "reviewCount": 19,
-        "developers": [
-          "Quantized Bit",
-          "badd"
-        ],
-        "publishers": [
-          "badd"
+          "Stefaaan06"
         ],
         "genres": [
           "Acción",
+          "Aventura",
           "Indie"
         ],
-        "shortDescription": "Reach the exit… until it runs away, everything collapses, and your pants catch fire. Six zones of chaos in a minimalist platformer.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4430580/1819bfe5ed8978fb6a9498b339a4470d1b22e6ad/header.jpg?t=1796723157",
+        "shortDescription": "A narrative first-person platformer set inside a decaying megastructure. Traverse through ruined architecture, solve environmental puzzles, and descend into the depths of a dying world to uncover an unsettling truth.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2547010/bb45b965274208663aa6d5ed0da252ee4de0eb6a/header.jpg?t=1795684212",
         "type": "game",
-        "shortDescriptionEn": "Reach the exit… until it runs away, everything collapses, and your pants catch fire. Six zones of chaos in a minimalist platformer.",
-        "score": 0.8318
+        "shortDescriptionEn": "A narrative first-person platformer set inside a decaying megastructure. Traverse through ruined architecture, solve environmental puzzles, and descend into the depths of a dying world to uncover an unsettling truth.",
+        "score": 0.836
       }
     ],
     "topMonth": [
@@ -770,7 +773,7 @@
         "discount": 0,
         "reviewSummary": "Very Positive",
         "reviewPct": 100,
-        "reviewCount": 156,
+        "reviewCount": 159,
         "developers": [
           "Cherish Fan"
         ],
@@ -786,7 +789,7 @@
         "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3376860/9e050268ee3fad43e9ff20113aa0bddd7e99da97/header.jpg?t=1795693843",
         "type": "game",
         "shortDescriptionEn": "A time-travel romance visual novel where sweet dates quickly turn into a high-stakes mystery...as handsome boys around you start dying right before your eyes! Trapped between dreams and memories, fighting fate itself—can you find a way to save everyone? Dear time traveler, welcome home.",
-        "score": 0.976
+        "score": 0.9764
       },
       {
         "id": "steam:5037200",
@@ -801,7 +804,7 @@
         "discount": 0,
         "reviewSummary": "Overwhelmingly Positive",
         "reviewPct": 98,
-        "reviewCount": 4290,
+        "reviewCount": 4320,
         "developers": [
           "temkosoft"
         ],
@@ -833,7 +836,7 @@
         "discount": 0,
         "reviewSummary": "Overwhelmingly Positive",
         "reviewPct": 98,
-        "reviewCount": 2802,
+        "reviewCount": 2874,
         "developers": [
           "HO! Games"
         ],
@@ -849,37 +852,7 @@
         "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3224600/ec4c212665296bd88ee2cb506455d6b1ceeb2c30/header.jpg?t=1793672035",
         "type": "game",
         "shortDescriptionEn": "Am I Nima is a psychological-horror game where you must convince your mom that you really are her daughter. Combine words together in your brain and use them to talk. Get her to trust you.",
-        "score": 0.9741
-      },
-      {
-        "id": "steam:4164330",
-        "appid": "4164330",
-        "source": "steam",
-        "name": "Oomi’s Nook",
-        "url": "https://store.steampowered.com/app/4164330/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4164330/acd2a8827ad6a38f732333524d683e797aaeb95e/header.jpg?t=1796337473",
-        "releaseDate": "2026-12-05",
-        "releaseText": "5 Dec, 2026",
-        "price": "7,26€",
-        "discount": 25,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 100,
-        "reviewCount": 137,
-        "developers": [
-          "Find the Lamp Games"
-        ],
-        "publishers": [
-          "Find the Lamp Games"
-        ],
-        "genres": [
-          "Casual",
-          "Indie"
-        ],
-        "shortDescription": "Oomi’s Nook es un relajante y divertido juego de decoración con pegatinas. Decora una acogedora habitación con pegatinas dibujadas a mano siguiendo los diseños o ¡da rienda suelta a tu creatividad! Observa cómo la adorable familia Oomi vive tranquilamente en el mundo que tú creas.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4164330/acd2a8827ad6a38f732333524d683e797aaeb95e/header.jpg?t=1796337473",
-        "type": "game",
-        "shortDescriptionEn": "Oomi’s Nook is a cozy and relaxing sticker decor game. Decorate a little room with hand-drawn style stickers according to the drawing or unleash your creativity! Follow the lighthearted everyday life of the adorable Oomi family and watch them live leisurely in the world you create!",
-        "score": 0.9727
+        "score": 0.9742
       },
       {
         "id": "steam:5365570",
@@ -894,7 +867,7 @@
         "discount": 0,
         "reviewSummary": "Very Positive",
         "reviewPct": 99,
-        "reviewCount": 316,
+        "reviewCount": 319,
         "developers": [
           "Nappa Studio",
           "Unicornio"
@@ -911,7 +884,7 @@
         "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5365570/5045bca95b8856af6788df93a78febcbf484b95e/header.jpg?t=1794610784",
         "type": "game",
         "shortDescriptionEn": "MATE, This Place is a MESS! is a cozy organizing game where you sort 5,000 yerba mate packages in a messy museum. Fill the shelves, brew your mate, unlock abilities and kick packages into place. At the end of the hall, a huge curtain hides the truth about the museum. What could it be?",
-        "score": 0.9717
+        "score": 0.9718
       },
       {
         "id": "steam:5547610",
@@ -988,7 +961,7 @@
         "discount": 0,
         "reviewSummary": "Overwhelmingly Positive",
         "reviewPct": 97,
-        "reviewCount": 2368,
+        "reviewCount": 2394,
         "developers": [
           "DieCorp Games"
         ],
@@ -1003,102 +976,69 @@
         "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3687090/af03fa8cadd860459554ac85a2e47c47190c9f90/header.jpg?t=1793219730",
         "type": "game",
         "shortDescriptionEn": "Dice Hoarder is a cozy organizing game where you restock a mysterious dice shop. Sort every die in the shop, match them into complete seven-piece sets, and uncover what is hidden behind your new job.",
-        "score": 0.9623
+        "score": 0.9624
       },
       {
-        "id": "steam:5378110",
-        "appid": "5378110",
+        "id": "steam:4164330",
+        "appid": "4164330",
         "source": "steam",
-        "name": "One More Lawn",
-        "url": "https://store.steampowered.com/app/5378110/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378110/9ac5251c1c2fd82c9b6fc5205e71dc94f65ec583/header.jpg?t=1793980608",
-        "releaseDate": "2026-11-12",
-        "releaseText": "12 Nov, 2026",
-        "price": "6,79€",
-        "discount": 0,
-        "reviewSummary": "Overwhelmingly Positive",
-        "reviewPct": 97,
-        "reviewCount": 2039,
+        "name": "Oomi’s Nook",
+        "url": "https://store.steampowered.com/app/4164330/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4164330/acd2a8827ad6a38f732333524d683e797aaeb95e/header.jpg?t=1796337473",
+        "releaseDate": "2026-12-05",
+        "releaseText": "5 Dec, 2026",
+        "price": "7,26€",
+        "discount": 25,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 99,
+        "reviewCount": 157,
         "developers": [
-          "Superdou"
+          "Find the Lamp Games"
         ],
         "publishers": [
-          "Superdou"
+          "Find the Lamp Games"
         ],
         "genres": [
           "Casual",
-          "Indie",
-          "Simuladores"
+          "Indie"
         ],
-        "shortDescription": "Corta el pasto en primera persona arriba de un tractorcito destartalado, solo o en cooperativo online, hasta 6. Eres un viejo gruñón que fuma, toma cerveza barata y no le importa nada, pero deja franjas perfectas. Una vecina exigente, un campo de golf abandonado, una boda en una isla.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5378110/9ac5251c1c2fd82c9b6fc5205e71dc94f65ec583/header.jpg?t=1793980608",
+        "shortDescription": "Oomi’s Nook es un relajante y divertido juego de decoración con pegatinas. Decora una acogedora habitación con pegatinas dibujadas a mano siguiendo los diseños o ¡da rienda suelta a tu creatividad! Observa cómo la adorable familia Oomi vive tranquilamente en el mundo que tú creas.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4164330/acd2a8827ad6a38f732333524d683e797aaeb95e/header.jpg?t=1796337473",
         "type": "game",
-        "shortDescriptionEn": "Mow lawns in first person on a beat-up riding mower, solo or online co-op up to 6 players. You're a grumpy old man who smokes, drinks cheap beer and doesn't care, but leaves perfect stripes. A picky neighbor, an abandoned golf course, an island wedding.",
-        "score": 0.9617
+        "shortDescriptionEn": "Oomi’s Nook is a cozy and relaxing sticker decor game. Decorate a little room with hand-drawn style stickers according to the drawing or unleash your creativity! Follow the lighthearted everyday life of the adorable Oomi family and watch them live leisurely in the world you create!",
+        "score": 0.959
       },
       {
-        "id": "steam:4493130",
-        "appid": "4493130",
+        "id": "steam:4150720",
+        "appid": "4150720",
         "source": "steam",
-        "name": "Ski-E-O! Ski Resort Tycoon",
-        "url": "https://store.steampowered.com/app/4493130/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4493130/0188d1a232e5ab2c906e136031e52da8486cbe77/header.jpg?t=1792696424",
-        "releaseDate": "2026-11-12",
-        "releaseText": "12 Nov, 2026",
-        "price": "19,49€",
+        "name": "Drunken Goddess Reflux",
+        "url": "https://store.steampowered.com/app/4150720/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1792768849",
+        "releaseDate": "2026-12-08",
+        "releaseText": "8 Dec, 2026",
+        "price": "3,59€",
         "discount": 0,
         "reviewSummary": "Overwhelmingly Positive",
-        "reviewPct": 97,
-        "reviewCount": 1139,
+        "reviewPct": 96,
+        "reviewCount": 9024,
         "developers": [
-          "Falling Damage Games"
+          "Alliance Arts",
+          "WHO YOU"
         ],
         "publishers": [
-          "Falling Damage Games"
-        ],
-        "genres": [
-          "Simuladores",
-          "Estrategia",
-          "Acceso anticipado"
-        ],
-        "shortDescription": "Crea tu imperio en la nieve: construye la acogedora estación de esquí de tus sueños en este juego de gestión. Adáptate al clima cambiante, traza pistas, coloca telesillas y construye alojamientos y bares de après-ski que mantendrán a miles de visitantes felices, calentitos y con la barriga llena.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4493130/0188d1a232e5ab2c906e136031e52da8486cbe77/header.jpg?t=1792696424",
-        "type": "game",
-        "shortDescriptionEn": "You're the Ski-E-O - build the cozy ski resort of your dreams in this management tycoon game. Adapt to ever-changing weather, paint trails, build lifts, and place the lodges and après bars that keep thousands of skiers warm, fed, and happy.",
-        "score": 0.9584
-      }
-    ],
-    "hiddenGems": [
-      {
-        "id": "steam:5401810",
-        "appid": "5401810",
-        "source": "steam",
-        "name": "A Wasteland Full of Cats",
-        "url": "https://store.steampowered.com/app/5401810/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401810/c4f4202eafe6c07aec58c440a013115b991ace27/header.jpg?t=1796834718",
-        "releaseDate": "2026-12-09",
-        "releaseText": "9 Dec, 2026",
-        "price": "8,69€",
-        "discount": 0,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 100,
-        "reviewCount": 84,
-        "developers": [
-          "Devcats"
-        ],
-        "publishers": [
-          "Devcats"
+          " Alliance Arts"
         ],
         "genres": [
           "Aventura",
           "Casual",
           "Indie"
         ],
-        "shortDescription": "Explora un universo estilo Fallout en una aventura relajada en la que buscar objetos en un mundo abierto. Rescata a los amigos de Fofiño, explora lugares icónicos del Yermo, alíate con compañeros y usa tu Pip-Kitty para resolver misterios... gato a gato.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401810/c4f4202eafe6c07aec58c440a013115b991ace27/header.jpg?t=1796834718",
+        "shortDescription": "Juega a una ruleta rusa de chupitos con una diablilla que siente por ti un amor de los que matan. Se trata de un juego de supervivencia donde o provocas que ella vomite su alma o será la tuya la que potes. Cuanto más bebas, más reglas podrás saltarte... te lo pasarás de muerte.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1792768849",
         "type": "game",
-        "shortDescriptionEn": "Explore a Fallout inspired universe, in a cozy open-world hidden-object adventure. Rescue Fofiño’s missing friends, search iconic Wasteland locations, team up with companions, and use your Pip-Kitty to solve mysteries—one cat at a time.",
-        "score": 0.9563
+        "shortDescriptionEn": "Face off in a Russian roulette drinking survival with a demon who'd kill for you—or kill you—where it's puke or be puked on for your soul. The more you drink, the more the rules break down, until it all spills into one hell of a night you'll never forget.",
+        "score": 0.9558
       },
       {
         "id": "steam:5390670",
@@ -1113,7 +1053,7 @@
         "discount": 0,
         "reviewSummary": "Very Positive",
         "reviewPct": 99,
-        "reviewCount": 132,
+        "reviewCount": 137,
         "developers": [
           "Horror Shop Games"
         ],
@@ -1128,7 +1068,39 @@
         "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5390670/61de00a6a19c8186b2651cc264cdc09416e314ba/header.jpg?t=1795511426",
         "type": "game",
         "shortDescriptionEn": "\"Deeper...\" is a short game about an obsessed diver. Diving accumulates DEEP, which you can spend to enhance your next dive. Your wife will faithfully wait and assist you but how long will you keep her worrying?",
-        "score": 0.9544
+        "score": 0.9555
+      }
+    ],
+    "hiddenGems": [
+      {
+        "id": "steam:4773720",
+        "appid": "4773720",
+        "source": "steam",
+        "name": "A Real Life Party",
+        "url": "https://store.steampowered.com/app/4773720/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773720/96ce1b1c0fec392d69634e2a3546ab077f692261/header.jpg?t=1795760102",
+        "releaseDate": "2026-11-26",
+        "releaseText": "26 Nov, 2026",
+        "price": "4,99€",
+        "discount": 0,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 98,
+        "reviewCount": 256,
+        "developers": [
+          "Anton Pätsi"
+        ],
+        "publishers": [
+          "Silakka Entertainment"
+        ],
+        "genres": [
+          "Indie",
+          "Simuladores"
+        ],
+        "shortDescription": "A 30 minute photographed social disaster. And you're invited!",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773720/96ce1b1c0fec392d69634e2a3546ab077f692261/header.jpg?t=1795760102",
+        "type": "game",
+        "shortDescriptionEn": "A 30 minute photographed social disaster. And you're invited!",
+        "score": 0.9545
       },
       {
         "id": "steam:3934180",
@@ -1159,36 +1131,6 @@
         "type": "game",
         "shortDescriptionEn": "Don Memo is a brave bull who embarks on one final journey across Costa Rica to rescue his granddaughter and confront Pisuicas. Fight against legends and shadows of the past in this 2D pixel platformer, while carrying the legacy of a family destined to protect the world from evil.",
         "score": 0.9542
-      },
-      {
-        "id": "steam:4773720",
-        "appid": "4773720",
-        "source": "steam",
-        "name": "A Real Life Party",
-        "url": "https://store.steampowered.com/app/4773720/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773720/96ce1b1c0fec392d69634e2a3546ab077f692261/header.jpg?t=1795760102",
-        "releaseDate": "2026-11-26",
-        "releaseText": "26 Nov, 2026",
-        "price": "4,99€",
-        "discount": 0,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 98,
-        "reviewCount": 249,
-        "developers": [
-          "Anton Pätsi"
-        ],
-        "publishers": [
-          "Silakka Entertainment"
-        ],
-        "genres": [
-          "Indie",
-          "Simuladores"
-        ],
-        "shortDescription": "A 30 minute photographed social disaster. And you're invited!",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4773720/96ce1b1c0fec392d69634e2a3546ab077f692261/header.jpg?t=1795760102",
-        "type": "game",
-        "shortDescriptionEn": "A 30 minute photographed social disaster. And you're invited!",
-        "score": 0.954
       },
       {
         "id": "steam:3412560",
@@ -1226,193 +1168,6 @@
         "score": 0.9525
       },
       {
-        "id": "steam:3284200",
-        "appid": "3284200",
-        "source": "steam",
-        "name": "Muri: Wildwoods",
-        "url": "https://store.steampowered.com/app/3284200/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284200/0e6265778c384c35c29de2f4464e4b114e9afc78/header.jpg?t=1796208069",
-        "releaseDate": "2026-12-07",
-        "releaseText": "7 Dec, 2026",
-        "price": "14,44€",
-        "discount": 15,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 98,
-        "reviewCount": 208,
-        "developers": [
-          "Speldosa Interactive"
-        ],
-        "publishers": [
-          "Speldosa Interactive"
-        ],
-        "genres": [
-          "Aventura",
-          "Casual",
-          "Indie"
-        ],
-        "shortDescription": "¡Juega como Pelle, une muri limpiador con la tarea de restaurar una isla de vuelta a la vida! ¡Explora ruinas misteriosas, limpia la corrupción, hazte amigo de criaturas adorables, colecciona bocetos, y salva al espíritu del bosque de Wildwood en esta acogedora aventura de simulación de limpieza!",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284200/0e6265778c384c35c29de2f4464e4b114e9afc78/header.jpg?t=1796208069",
-        "type": "game",
-        "shortDescriptionEn": "Play as Pelle, a curious cleaner muri tasked with restoring an island back to life! Explore mysterious ruins, clean away corruption, befriend cute critters, collect sketches, and save the Wildwood’s nature spirit in this cozy cleaning-sim adventure!",
-        "score": 0.9505
-      },
-      {
-        "id": "steam:3991790",
-        "appid": "3991790",
-        "source": "steam",
-        "name": "Attack of the Astrals",
-        "url": "https://store.steampowered.com/app/3991790/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3991790/35140118e5977a29e7c052485e55b0a0e09b174b/header.jpg?t=1795755595",
-        "releaseDate": "2026-11-26",
-        "releaseText": "26 Nov, 2026",
-        "price": "11,99€",
-        "discount": 0,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 98,
-        "reviewCount": 176,
-        "developers": [
-          "Hewer's Workshop"
-        ],
-        "publishers": [
-          "Goblinz Publishing",
-          "Gamirror Games"
-        ],
-        "genres": [
-          "Indie",
-          "Estrategia"
-        ],
-        "shortDescription": "Heroes and villains fight the cosmos in this tactical roguelike! Every move unleashes an attack in quick battles that reward creative strategies. Combine necromancy, explosives, mimicry and more to thwart the evolving Astral threat!",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3991790/35140118e5977a29e7c052485e55b0a0e09b174b/header.jpg?t=1795755595",
-        "type": "game",
-        "shortDescriptionEn": "Heroes and villains fight the cosmos in this tactical roguelike! Every move unleashes an attack in quick battles that reward creative strategies. Combine necromancy, explosives, mimicry and more to thwart the evolving Astral threat!",
-        "score": 0.9469
-      },
-      {
-        "id": "steam:4729050",
-        "appid": "4729050",
-        "source": "steam",
-        "name": "Vibe Train",
-        "url": "https://store.steampowered.com/app/4729050/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4729050/f2bc87dceea753a763fcb75e1174215f0f3366f7/header.jpg?t=1795742124",
-        "releaseDate": "2026-11-26",
-        "releaseText": "26 Nov, 2026",
-        "price": "7,79€",
-        "discount": 0,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 98,
-        "reviewCount": 174,
-        "developers": [
-          "IGNICORE GAMES"
-        ],
-        "publishers": [
-          "IGNICORE GAMES"
-        ],
-        "genres": [
-          "Casual",
-          "Indie",
-          "Simuladores",
-          "Estrategia"
-        ],
-        "shortDescription": "Un relajante juego idle de trenes. Construye tu propio tren en la parte inferior de la pantalla, comercia, transporta pasajeros y cultiva mientras disfrutas de un tranquilo viaje por un hermoso mundo de pixel art.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4729050/f2bc87dceea753a763fcb75e1174215f0f3366f7/header.jpg?t=1795742124",
-        "type": "game",
-        "shortDescriptionEn": "A cozy train-themed idle game. Build your own train at the bottom of your screen, trade goods, carry passengers, and grow crops as you enjoy a relaxing journey through a beautiful pixel-art world.",
-        "score": 0.9466
-      },
-      {
-        "id": "steam:5292590",
-        "appid": "5292590",
-        "source": "steam",
-        "name": "PW7A",
-        "url": "https://store.steampowered.com/app/5292590/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5292590/015b22a23fc8a6cd629a49df51c6a99dfb059628/header.jpg?t=1796115645",
-        "releaseDate": "2026-12-01",
-        "releaseText": "1 Dec, 2026",
-        "price": "2,67€",
-        "discount": 15,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 100,
-        "reviewCount": 66,
-        "developers": [
-          "スイカ食べ食べうさぎ"
-        ],
-        "publishers": [
-          "スイカ食べ食べうさぎ"
-        ],
-        "genres": [
-          "Aventura",
-          "Casual",
-          "Indie"
-        ],
-        "shortDescription": "You awaken from a long sleep as a robot. All you know is that this game is called PW7A. Turn your insights into the power to open new paths in this compact 2D pixel-art puzzle adventure.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5292590/015b22a23fc8a6cd629a49df51c6a99dfb059628/header.jpg?t=1796115645",
-        "type": "game",
-        "shortDescriptionEn": "You awaken from a long sleep as a robot. All you know is that this game is called PW7A. Turn your insights into the power to open new paths in this compact 2D pixel-art puzzle adventure.",
-        "score": 0.945
-      },
-      {
-        "id": "steam:4567020",
-        "appid": "4567020",
-        "source": "steam",
-        "name": "AMEN: The Quiet Exodus",
-        "url": "https://store.steampowered.com/app/4567020/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4567020/db3385702615cf6c4a076fd87a1819b479a9efe0/header.jpg?t=1796151636",
-        "releaseDate": "2026-12-01",
-        "releaseText": "1 Dec, 2026",
-        "price": "11,49€",
-        "discount": 0,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 98,
-        "reviewCount": 139,
-        "developers": [
-          "AMENTEAM"
-        ],
-        "publishers": [
-          "AMENTEAM"
-        ],
-        "genres": [
-          "Aventura",
-          "Indie"
-        ],
-        "shortDescription": "Cursed the womb that bears emptiness beneath its heart. For twenty-five years children have been born without souls, and a soul can only be restored by taking another’s. Ilaya Cassette wants to know what’s wrong with her. A gothic visual novel, fully voiced in Russian. Prologue and Part I out now.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4567020/db3385702615cf6c4a076fd87a1819b479a9efe0/header.jpg?t=1796151636",
-        "type": "game",
-        "shortDescriptionEn": "Cursed the womb that bears emptiness beneath its heart. For twenty-five years children have been born without souls, and a soul can only be restored by taking another’s. Ilaya Cassette wants to know what’s wrong with her. A gothic visual novel, fully voiced in Russian. Prologue and Part I out now.",
-        "score": 0.9408
-      },
-      {
-        "id": "steam:4593380",
-        "appid": "4593380",
-        "source": "steam",
-        "name": "Ikemen Big Bang: A Dating Game About Potentially Hot Guys",
-        "url": "https://store.steampowered.com/app/4593380/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593380/44c06a5ea580c81cf1c57255377cdec8cca235c6/header.jpg?t=1794282611",
-        "releaseDate": "2026-11-16",
-        "releaseText": "16 Nov, 2026",
-        "price": "4,99€",
-        "discount": 0,
-        "reviewSummary": "Very Positive",
-        "reviewPct": 97,
-        "reviewCount": 228,
-        "developers": [
-          "Mikimaki"
-        ],
-        "publishers": [
-          "Mikimaki",
-          "346lab Localization"
-        ],
-        "genres": [
-          "Aventura",
-          "Casual",
-          "Indie"
-        ],
-        "shortDescription": "“That customer today might turn hot! Maybe you should trust your gut and try dating him!” Encouraged by your pet chinchilla, you start a trial relationship on a hunch! Will he actually turn hot… or not!? A romantic comedy Otome game. Fully voiced (except for the protagonist).",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593380/44c06a5ea580c81cf1c57255377cdec8cca235c6/header.jpg?t=1794282611",
-        "type": "game",
-        "shortDescriptionEn": "“That customer today might turn hot! Maybe you should trust your gut and try dating him!” Encouraged by your pet chinchilla, you start a trial relationship on a hunch! Will he actually turn hot… or not!? A romantic comedy Otome game. Fully voiced (except for the protagonist).",
-        "score": 0.9389
-      },
-      {
         "id": "steam:4946440",
         "appid": "4946440",
         "source": "steam",
@@ -1424,8 +1179,8 @@
         "price": "8,69€",
         "discount": 0,
         "reviewSummary": "Very Positive",
-        "reviewPct": 97,
-        "reviewCount": 210,
+        "reviewPct": 98,
+        "reviewCount": 215,
         "developers": [
           "Tevark"
         ],
@@ -1442,7 +1197,256 @@
         "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4946440/d4fb44826f084a1a23fa3dd08cb4c46c18583daa/header.jpg?t=1794255272",
         "type": "game",
         "shortDescriptionEn": "A physics sandbox about Murray, who didn't let a witch merge onto the highway. She sent him to The Granule, and something already lives there. You. Burn, freeze, shock, slice, and mend him. None of it is scripted, and the room is not all there is.",
-        "score": 0.9372
+        "score": 0.9512
+      },
+      {
+        "id": "steam:3991790",
+        "appid": "3991790",
+        "source": "steam",
+        "name": "Attack of the Astrals",
+        "url": "https://store.steampowered.com/app/3991790/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3991790/35140118e5977a29e7c052485e55b0a0e09b174b/header.jpg?t=1795755595",
+        "releaseDate": "2026-11-26",
+        "releaseText": "26 Nov, 2026",
+        "price": "11,99€",
+        "discount": 0,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 98,
+        "reviewCount": 181,
+        "developers": [
+          "Hewer's Workshop"
+        ],
+        "publishers": [
+          "Goblinz Publishing",
+          "Gamirror Games"
+        ],
+        "genres": [
+          "Indie",
+          "Estrategia"
+        ],
+        "shortDescription": "Heroes and villains fight the cosmos in this tactical roguelike! Every move unleashes an attack in quick battles that reward creative strategies. Combine necromancy, explosives, mimicry and more to thwart the evolving Astral threat!",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3991790/35140118e5977a29e7c052485e55b0a0e09b174b/header.jpg?t=1795755595",
+        "type": "game",
+        "shortDescriptionEn": "Heroes and villains fight the cosmos in this tactical roguelike! Every move unleashes an attack in quick battles that reward creative strategies. Combine necromancy, explosives, mimicry and more to thwart the evolving Astral threat!",
+        "score": 0.9475
+      },
+      {
+        "id": "steam:5292590",
+        "appid": "5292590",
+        "source": "steam",
+        "name": "PW7A",
+        "url": "https://store.steampowered.com/app/5292590/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5292590/015b22a23fc8a6cd629a49df51c6a99dfb059628/header.jpg?t=1796115645",
+        "releaseDate": "2026-12-01",
+        "releaseText": "1 Dec, 2026",
+        "price": "2,67€",
+        "discount": 15,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 100,
+        "reviewCount": 69,
+        "developers": [
+          "スイカ食べ食べうさぎ"
+        ],
+        "publishers": [
+          "スイカ食べ食べうさぎ"
+        ],
+        "genres": [
+          "Aventura",
+          "Casual",
+          "Indie"
+        ],
+        "shortDescription": "You awaken from a long sleep as a robot. All you know is that this game is called PW7A. Turn your insights into the power to open new paths in this compact 2D pixel-art puzzle adventure.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5292590/015b22a23fc8a6cd629a49df51c6a99dfb059628/header.jpg?t=1796115645",
+        "type": "game",
+        "shortDescriptionEn": "You awaken from a long sleep as a robot. All you know is that this game is called PW7A. Turn your insights into the power to open new paths in this compact 2D pixel-art puzzle adventure.",
+        "score": 0.9473
+      },
+      {
+        "id": "steam:4729050",
+        "appid": "4729050",
+        "source": "steam",
+        "name": "Vibe Train",
+        "url": "https://store.steampowered.com/app/4729050/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4729050/f2bc87dceea753a763fcb75e1174215f0f3366f7/header.jpg?t=1795742124",
+        "releaseDate": "2026-11-26",
+        "releaseText": "26 Nov, 2026",
+        "price": "7,79€",
+        "discount": 0,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 98,
+        "reviewCount": 176,
+        "developers": [
+          "IGNICORE GAMES"
+        ],
+        "publishers": [
+          "IGNICORE GAMES"
+        ],
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simuladores",
+          "Estrategia"
+        ],
+        "shortDescription": "Un relajante juego idle de trenes. Construye tu propio tren en la parte inferior de la pantalla, comercia, transporta pasajeros y cultiva mientras disfrutas de un tranquilo viaje por un hermoso mundo de pixel art.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4729050/f2bc87dceea753a763fcb75e1174215f0f3366f7/header.jpg?t=1795742124",
+        "type": "game",
+        "shortDescriptionEn": "A cozy train-themed idle game. Build your own train at the bottom of your screen, trade goods, carry passengers, and grow crops as you enjoy a relaxing journey through a beautiful pixel-art world.",
+        "score": 0.9469
+      },
+      {
+        "id": "steam:5401810",
+        "appid": "5401810",
+        "source": "steam",
+        "name": "A Wasteland Full of Cats",
+        "url": "https://store.steampowered.com/app/5401810/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401810/c4f4202eafe6c07aec58c440a013115b991ace27/header.jpg?t=1796834718",
+        "releaseDate": "2026-12-09",
+        "releaseText": "9 Dec, 2026",
+        "price": "8,69€",
+        "discount": 0,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 99,
+        "reviewCount": 103,
+        "developers": [
+          "Devcats"
+        ],
+        "publishers": [
+          "Devcats"
+        ],
+        "genres": [
+          "Aventura",
+          "Casual",
+          "Indie"
+        ],
+        "shortDescription": "Explora un universo estilo Fallout en una aventura relajada en la que buscar objetos en un mundo abierto. Rescata a los amigos de Fofiño, explora lugares icónicos del Yermo, alíate con compañeros y usa tu Pip-Kitty para resolver misterios... gato a gato.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5401810/c4f4202eafe6c07aec58c440a013115b991ace27/header.jpg?t=1796834718",
+        "type": "game",
+        "shortDescriptionEn": "Explore a Fallout inspired universe, in a cozy open-world hidden-object adventure. Rescue Fofiño’s missing friends, search iconic Wasteland locations, team up with companions, and use your Pip-Kitty to solve mysteries—one cat at a time.",
+        "score": 0.9466
+      },
+      {
+        "id": "steam:4567020",
+        "appid": "4567020",
+        "source": "steam",
+        "name": "AMEN: The Quiet Exodus",
+        "url": "https://store.steampowered.com/app/4567020/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4567020/db3385702615cf6c4a076fd87a1819b479a9efe0/header.jpg?t=1796151636",
+        "releaseDate": "2026-12-01",
+        "releaseText": "1 Dec, 2026",
+        "price": "11,49€",
+        "discount": 0,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 98,
+        "reviewCount": 141,
+        "developers": [
+          "AMENTEAM"
+        ],
+        "publishers": [
+          "AMENTEAM"
+        ],
+        "genres": [
+          "Aventura",
+          "Indie"
+        ],
+        "shortDescription": "Cursed the womb that bears emptiness beneath its heart. For twenty-five years children have been born without souls, and a soul can only be restored by taking another’s. Ilaya Cassette wants to know what’s wrong with her. A gothic visual novel, fully voiced in Russian. Prologue and Part I out now.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4567020/db3385702615cf6c4a076fd87a1819b479a9efe0/header.jpg?t=1796151636",
+        "type": "game",
+        "shortDescriptionEn": "Cursed the womb that bears emptiness beneath its heart. For twenty-five years children have been born without souls, and a soul can only be restored by taking another’s. Ilaya Cassette wants to know what’s wrong with her. A gothic visual novel, fully voiced in Russian. Prologue and Part I out now.",
+        "score": 0.9412
+      },
+      {
+        "id": "steam:4593380",
+        "appid": "4593380",
+        "source": "steam",
+        "name": "Ikemen Big Bang: A Dating Game About Potentially Hot Guys",
+        "url": "https://store.steampowered.com/app/4593380/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593380/44c06a5ea580c81cf1c57255377cdec8cca235c6/header.jpg?t=1794282611",
+        "releaseDate": "2026-11-16",
+        "releaseText": "16 Nov, 2026",
+        "price": "4,99€",
+        "discount": 0,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 97,
+        "reviewCount": 230,
+        "developers": [
+          "Mikimaki"
+        ],
+        "publishers": [
+          "Mikimaki",
+          "346lab Localization"
+        ],
+        "genres": [
+          "Aventura",
+          "Casual",
+          "Indie"
+        ],
+        "shortDescription": "“That customer today might turn hot! Maybe you should trust your gut and try dating him!” Encouraged by your pet chinchilla, you start a trial relationship on a hunch! Will he actually turn hot… or not!? A romantic comedy Otome game. Fully voiced (except for the protagonist).",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4593380/44c06a5ea580c81cf1c57255377cdec8cca235c6/header.jpg?t=1794282611",
+        "type": "game",
+        "shortDescriptionEn": "“That customer today might turn hot! Maybe you should trust your gut and try dating him!” Encouraged by your pet chinchilla, you start a trial relationship on a hunch! Will he actually turn hot… or not!? A romantic comedy Otome game. Fully voiced (except for the protagonist).",
+        "score": 0.9391
+      },
+      {
+        "id": "steam:4522410",
+        "appid": "4522410",
+        "source": "steam",
+        "name": "Ember Express",
+        "url": "https://store.steampowered.com/app/4522410/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/bd4724dd19b21629e471659ab742e31f56d9d805/header.jpg?t=1796752187",
+        "releaseDate": "2026-12-10",
+        "releaseText": "10 Dec, 2026",
+        "price": "6,11€",
+        "discount": 10,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 100,
+        "reviewCount": 59,
+        "developers": [
+          "plasmafall"
+        ],
+        "publishers": [
+          "WindField Games"
+        ],
+        "genres": [
+          "Aventura",
+          "Indie",
+          "Rol"
+        ],
+        "shortDescription": "Ember Express is a sci-fi light yuri narrative adventure. Step into the role of a junior researcher at megacorporation COSMIC, uncover the truth behind the \"Ember\" incident, and rekindle a buried memory with your mysterious superior.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4522410/bd4724dd19b21629e471659ab742e31f56d9d805/header.jpg?t=1796752187",
+        "type": "game",
+        "shortDescriptionEn": "Ember Express is a sci-fi light yuri narrative adventure. Step into the role of a junior researcher at megacorporation COSMIC, uncover the truth behind the \"Ember\" incident, and rekindle a buried memory with your mysterious superior.",
+        "score": 0.9389
+      },
+      {
+        "id": "steam:3284200",
+        "appid": "3284200",
+        "source": "steam",
+        "name": "Muri: Wildwoods",
+        "url": "https://store.steampowered.com/app/3284200/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284200/0e6265778c384c35c29de2f4464e4b114e9afc78/header.jpg?t=1796208069",
+        "releaseDate": "2026-12-07",
+        "releaseText": "7 Dec, 2026",
+        "price": "14,44€",
+        "discount": 15,
+        "reviewSummary": "Very Positive",
+        "reviewPct": 97,
+        "reviewCount": 225,
+        "developers": [
+          "Speldosa Interactive"
+        ],
+        "publishers": [
+          "Speldosa Interactive"
+        ],
+        "genres": [
+          "Aventura",
+          "Casual",
+          "Indie"
+        ],
+        "shortDescription": "¡Juega como Pelle, une muri limpiador con la tarea de restaurar una isla de vuelta a la vida! ¡Explora ruinas misteriosas, limpia la corrupción, hazte amigo de criaturas adorables, colecciona bocetos, y salva al espíritu del bosque de Wildwood en esta acogedora aventura de simulación de limpieza!",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3284200/0e6265778c384c35c29de2f4464e4b114e9afc78/header.jpg?t=1796208069",
+        "type": "game",
+        "shortDescriptionEn": "Play as Pelle, a curious cleaner muri tasked with restoring an island back to life! Explore mysterious ruins, clean away corruption, befriend cute critters, collect sketches, and save the Wildwood’s nature spirit in this cozy cleaning-sim adventure!",
+        "score": 0.9386
       }
     ],
     "upcoming": [
@@ -1479,37 +1483,6 @@
         "score": 0
       },
       {
-        "id": "steam:4929280",
-        "appid": "4929280",
-        "source": "steam",
-        "name": "Act Normal",
-        "url": "https://store.steampowered.com/app/4929280/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg?t=1795713317",
-        "releaseDate": "2026-12-15",
-        "releaseText": "15 Dec, 2026",
-        "price": null,
-        "discount": 0,
-        "reviewSummary": null,
-        "reviewPct": null,
-        "reviewCount": 0,
-        "popularityRank": 2,
-        "developers": [
-          "Signal-Null"
-        ],
-        "publishers": [
-          "Signal-Null"
-        ],
-        "genres": [
-          "Casual",
-          "Indie"
-        ],
-        "shortDescription": "Todos parecen NPC, pero algunos son jugadores reales. Mézclate entre la multitud, descubre a los demás y supera a tus rivales con astucia en caóticos modos de juego multijugador. Recuerda una sola cosa: Act Normal.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg?t=1795713317",
-        "type": "game",
-        "shortDescriptionEn": "Everyone looks like an NPC. Some of them are players. Blend in, spot the others, and outsmart your opponents across chaotic multiplayer game modes. Just remember one thing: Act Normal.",
-        "score": 0
-      },
-      {
         "id": "steam:3216520",
         "appid": "3216520",
         "source": "steam",
@@ -1523,7 +1496,7 @@
         "reviewSummary": null,
         "reviewPct": null,
         "reviewCount": 0,
-        "popularityRank": 3,
+        "popularityRank": 2,
         "developers": [
           "Bubblebird Studio"
         ],
@@ -1542,6 +1515,37 @@
         "score": 0
       },
       {
+        "id": "steam:4929280",
+        "appid": "4929280",
+        "source": "steam",
+        "name": "Act Normal",
+        "url": "https://store.steampowered.com/app/4929280/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg?t=1795713317",
+        "releaseDate": "2026-12-15",
+        "releaseText": "15 Dec, 2026",
+        "price": null,
+        "discount": 0,
+        "reviewSummary": null,
+        "reviewPct": null,
+        "reviewCount": 0,
+        "popularityRank": 3,
+        "developers": [
+          "Signal-Null"
+        ],
+        "publishers": [
+          "Signal-Null"
+        ],
+        "genres": [
+          "Casual",
+          "Indie"
+        ],
+        "shortDescription": "Todos parecen NPC, pero algunos son jugadores reales. Mézclate entre la multitud, descubre a los demás y supera a tus rivales con astucia en caóticos modos de juego multijugador. Recuerda una sola cosa: Act Normal.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4929280/5a38c46e5de8414198f73b86836e8bf4b179b137/header.jpg?t=1795713317",
+        "type": "game",
+        "shortDescriptionEn": "Everyone looks like an NPC. Some of them are players. Blend in, spot the others, and outsmart your opponents across chaotic multiplayer game modes. Just remember one thing: Act Normal.",
+        "score": 0
+      },
+      {
         "id": "steam:5489350",
         "appid": "5489350",
         "source": "steam",
@@ -1555,7 +1559,7 @@
         "reviewSummary": null,
         "reviewPct": null,
         "reviewCount": 0,
-        "popularityRank": 5,
+        "popularityRank": 4,
         "developers": [
           "Exopoint Initiative"
         ],
@@ -1588,7 +1592,7 @@
         "reviewSummary": null,
         "reviewPct": null,
         "reviewCount": 0,
-        "popularityRank": 6,
+        "popularityRank": 5,
         "developers": [
           "NorthStarLight"
         ],
@@ -1605,6 +1609,40 @@
         "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3399660/8fb96b1c1cb40a304579f16de9d58a844a840653/header.jpg?t=1795979079",
         "type": "game",
         "shortDescriptionEn": "Feed the nest. Grow the swarm. Devour the world. A dark incremental ant colony game where one ant becomes thousands. Gather food, upgrade the nest, uncover strange offerings, and fight for survival. Face the HUNGER - or become it...",
+        "score": 0
+      },
+      {
+        "id": "steam:4234750",
+        "appid": "4234750",
+        "source": "steam",
+        "name": "Kaiju Princess: Super Survivor Showdown",
+        "url": "https://store.steampowered.com/app/4234750/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/7d95771b1075ed7a38eee9258cdb5e3364c36dad/header.jpg?t=1796733453",
+        "releaseDate": "2026-12-16",
+        "releaseText": "16 Dec, 2026",
+        "price": null,
+        "discount": 0,
+        "reviewSummary": null,
+        "reviewPct": null,
+        "reviewCount": 0,
+        "popularityRank": 6,
+        "developers": [
+          "硬猿団 O.U.E.N. Apes",
+          "PantyParrot"
+        ],
+        "publishers": [
+          "Mango Party",
+          "PantyParrot"
+        ],
+        "genres": [
+          "Acción",
+          "Casual",
+          "Indie"
+        ],
+        "shortDescription": "Explore a phantasmic realm! Pulverize your enemies! Don't die! Ah... But don't forget to find a way out! Choose from a variety of weapons, skills, and items to complement your character's traits and customize the optimal combat style for survival. Get ready for a fast-paced roguelike survival game!",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/7d95771b1075ed7a38eee9258cdb5e3364c36dad/header.jpg?t=1796733453",
+        "type": "game",
+        "shortDescriptionEn": "Explore a phantasmic realm! Pulverize your enemies! Don't die! Ah... But don't forget to find a way out! Choose from a variety of weapons, skills, and items to complement your character's traits and customize the optimal combat style for survival. Get ready for a fast-paced roguelike survival game!",
         "score": 0
       },
       {
@@ -1640,40 +1678,6 @@
         "score": 0
       },
       {
-        "id": "steam:4234750",
-        "appid": "4234750",
-        "source": "steam",
-        "name": "Kaiju Princess: Super Survivor Showdown",
-        "url": "https://store.steampowered.com/app/4234750/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/7d95771b1075ed7a38eee9258cdb5e3364c36dad/header.jpg?t=1796733453",
-        "releaseDate": "2026-12-16",
-        "releaseText": "16 Dec, 2026",
-        "price": null,
-        "discount": 0,
-        "reviewSummary": null,
-        "reviewPct": null,
-        "reviewCount": 0,
-        "popularityRank": 8,
-        "developers": [
-          "硬猿団 O.U.E.N. Apes",
-          "PantyParrot"
-        ],
-        "publishers": [
-          "Mango Party",
-          "PantyParrot"
-        ],
-        "genres": [
-          "Acción",
-          "Casual",
-          "Indie"
-        ],
-        "shortDescription": "Explore a phantasmic realm! Pulverize your enemies! Don't die! Ah... But don't forget to find a way out! Choose from a variety of weapons, skills, and items to complement your character's traits and customize the optimal combat style for survival. Get ready for a fast-paced roguelike survival game!",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4234750/7d95771b1075ed7a38eee9258cdb5e3364c36dad/header.jpg?t=1796733453",
-        "type": "game",
-        "shortDescriptionEn": "Explore a phantasmic realm! Pulverize your enemies! Don't die! Ah... But don't forget to find a way out! Choose from a variety of weapons, skills, and items to complement your character's traits and customize the optimal combat style for survival. Get ready for a fast-paced roguelike survival game!",
-        "score": 0
-      },
-      {
         "id": "steam:4830110",
         "appid": "4830110",
         "source": "steam",
@@ -1687,7 +1691,7 @@
         "reviewSummary": null,
         "reviewPct": null,
         "reviewCount": 0,
-        "popularityRank": 9,
+        "popularityRank": 8,
         "developers": [
           "Ashen Studios",
           "IURAS Studios"
@@ -1721,7 +1725,7 @@
         "reviewSummary": null,
         "reviewPct": null,
         "reviewCount": 0,
-        "popularityRank": 10,
+        "popularityRank": 9,
         "developers": [
           "FLEXUS"
         ],
@@ -1737,6 +1741,39 @@
         "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4534960/7ddef53346afe3e3d4d479dbed740cdb38cfe09a/header.jpg?t=1787132605",
         "type": "game",
         "shortDescriptionEn": "Play in co-op as the crew of the world’s worst airline. Your plane is falling apart, your cargo is illegal, and passenger safety barely makes the list.",
+        "score": 0
+      },
+      {
+        "id": "steam:4952700",
+        "appid": "4952700",
+        "source": "steam",
+        "name": "LIMINAL: Within",
+        "url": "https://store.steampowered.com/app/4952700/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4952700/e99b616acca3fb77f8865eb040cee130f5c689a6/header.jpg?t=1796926735",
+        "releaseDate": "2026-12-15",
+        "releaseText": "15 Dec, 2026",
+        "price": null,
+        "discount": 0,
+        "reviewSummary": null,
+        "reviewPct": null,
+        "reviewCount": 0,
+        "popularityRank": 10,
+        "developers": [
+          "OntologyPlay"
+        ],
+        "publishers": [
+          "OntologyPlay"
+        ],
+        "genres": [
+          "Aventura",
+          "Indie",
+          "Rol",
+          "Estrategia"
+        ],
+        "shortDescription": "LIMINAL: Within is a surreal detective mystery. In 1990s coastal Japan, a murder and a video game bind the fates of a deceased actress and three men. Journey between a pixel-art RPG and interactive animation to uncover the truth behind a game that kills and a secret that could destroy everything.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4952700/e99b616acca3fb77f8865eb040cee130f5c689a6/header.jpg?t=1796926735",
+        "type": "game",
+        "shortDescriptionEn": "LIMINAL: Within is a surreal detective mystery. In 1990s coastal Japan, a murder and a video game bind the fates of a deceased actress and three men. Journey between a pixel-art RPG and interactive animation to uncover the truth behind a game that kills and a secret that could destroy everything.",
         "score": 0
       },
       {
@@ -1773,39 +1810,6 @@
         "score": 0
       },
       {
-        "id": "steam:4952700",
-        "appid": "4952700",
-        "source": "steam",
-        "name": "LIMINAL: Within",
-        "url": "https://store.steampowered.com/app/4952700/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4952700/e99b616acca3fb77f8865eb040cee130f5c689a6/header.jpg?t=1796926735",
-        "releaseDate": "2026-12-15",
-        "releaseText": "15 Dec, 2026",
-        "price": null,
-        "discount": 0,
-        "reviewSummary": null,
-        "reviewPct": null,
-        "reviewCount": 0,
-        "popularityRank": 12,
-        "developers": [
-          "OntologyPlay"
-        ],
-        "publishers": [
-          "OntologyPlay"
-        ],
-        "genres": [
-          "Aventura",
-          "Indie",
-          "Rol",
-          "Estrategia"
-        ],
-        "shortDescription": "LIMINAL: Within is a surreal detective mystery. In 1990s coastal Japan, a murder and a video game bind the fates of a deceased actress and three men. Journey between a pixel-art RPG and interactive animation to uncover the truth behind a game that kills and a secret that could destroy everything.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4952700/e99b616acca3fb77f8865eb040cee130f5c689a6/header.jpg?t=1796926735",
-        "type": "game",
-        "shortDescriptionEn": "LIMINAL: Within is a surreal detective mystery. In 1990s coastal Japan, a murder and a video game bind the fates of a deceased actress and three men. Journey between a pixel-art RPG and interactive animation to uncover the truth behind a game that kills and a secret that could destroy everything.",
-        "score": 0
-      },
-      {
         "id": "steam:5515960",
         "appid": "5515960",
         "source": "steam",
@@ -1819,7 +1823,7 @@
         "reviewSummary": null,
         "reviewPct": null,
         "reviewCount": 0,
-        "popularityRank": 13,
+        "popularityRank": 12,
         "developers": [
           "NewGen"
         ],
@@ -1838,72 +1842,6 @@
         "score": 0
       },
       {
-        "id": "steam:5427600",
-        "appid": "5427600",
-        "source": "steam",
-        "name": "天平游戏2 Inner Scales 2",
-        "url": "https://store.steampowered.com/app/5427600/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427600/42e5500dfb5179d758a2c03ad19651e1cf96511a/header.jpg?t=1796797111",
-        "releaseDate": "2026-12-12",
-        "releaseText": "12 Dec, 2026",
-        "price": null,
-        "discount": 0,
-        "reviewSummary": null,
-        "reviewPct": null,
-        "reviewCount": 0,
-        "popularityRank": 14,
-        "developers": [
-          "MYSTERY CROWN"
-        ],
-        "publishers": [
-          "MYSTERY CROWN"
-        ],
-        "genres": [
-          "Aventura",
-          "Casual",
-          "Indie",
-          "Rol",
-          "Simuladores"
-        ],
-        "shortDescription": "Inner Scales 2 is a first‑person immersive FMV. You act as Zhang Cheng, secretly probing the sinister conspiracy behind the Xinyuan website. Join thirteen female leads in multiple brutal challenge rounds. Your choices trigger branching narratives, unlocking unique endings with different heroines.",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427600/42e5500dfb5179d758a2c03ad19651e1cf96511a/header.jpg?t=1796797111",
-        "type": "game",
-        "shortDescriptionEn": "Inner Scales 2 is a first‑person immersive FMV. You act as Zhang Cheng, secretly probing the sinister conspiracy behind the Xinyuan website. Join thirteen female leads in multiple brutal challenge rounds. Your choices trigger branching narratives, unlocking unique endings with different heroines.",
-        "score": 0
-      },
-      {
-        "id": "steam:4898730",
-        "appid": "4898730",
-        "source": "steam",
-        "name": "General Jeon",
-        "url": "https://store.steampowered.com/app/4898730/",
-        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4898730/4961a5641350e772511148d9bc0ec47353fa6c6a/header.jpg?t=1796966134",
-        "releaseDate": "2026-12-12",
-        "releaseText": "12 Dec, 2026",
-        "price": null,
-        "discount": 0,
-        "reviewSummary": null,
-        "reviewPct": null,
-        "reviewCount": 0,
-        "popularityRank": 16,
-        "developers": [
-          "崩溃猛犸"
-        ],
-        "publishers": [
-          "崩溃猛犸"
-        ],
-        "genres": [
-          "Indie",
-          "Rol",
-          "Estrategia"
-        ],
-        "shortDescription": "From a peasant boy in peninsula, to the most powerful man in the nation — and finally, to a criminal facing the judgment of history —— Sixty years of turbulence. One road from a thatched hut to the Blue House. How far will you go?",
-        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4898730/4961a5641350e772511148d9bc0ec47353fa6c6a/header.jpg?t=1796966134",
-        "type": "game",
-        "shortDescriptionEn": "From a peasant boy in peninsula, to the most powerful man in the nation — and finally, to a criminal facing the judgment of history —— Sixty years of turbulence. One road from a thatched hut to the Blue House. How far will you go?",
-        "score": 0
-      },
-      {
         "id": "steam:3782840",
         "appid": "3782840",
         "source": "steam",
@@ -1917,7 +1855,7 @@
         "reviewSummary": null,
         "reviewPct": null,
         "reviewCount": 0,
-        "popularityRank": 17,
+        "popularityRank": 13,
         "developers": [
           "Cookiecrayon"
         ],
@@ -1948,7 +1886,7 @@
         "reviewSummary": null,
         "reviewPct": null,
         "reviewCount": 0,
-        "popularityRank": 18,
+        "popularityRank": 14,
         "developers": [
           "noshuio"
         ],
@@ -1967,6 +1905,38 @@
         "score": 0
       },
       {
+        "id": "steam:5577160",
+        "appid": "5577160",
+        "source": "steam",
+        "name": "Untangle The Internet",
+        "url": "https://store.steampowered.com/app/5577160/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577160/b19e2c9249d5a8d1128f0ebe8ed2453cdb7bb6ce/header.jpg?t=1796917156",
+        "releaseDate": "2027-01-15",
+        "releaseText": "15 Jan, 2027",
+        "price": null,
+        "discount": 0,
+        "reviewSummary": null,
+        "reviewPct": null,
+        "reviewCount": 0,
+        "popularityRank": 15,
+        "developers": [
+          "Loudbox"
+        ],
+        "publishers": [
+          "Loudbox"
+        ],
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simuladores"
+        ],
+        "shortDescription": "Todos los cables del mundo han acabado en un montón gigante en el suelo de un centro de datos. Sácalos, conéctalos y mira cómo el lío se convierte en filas ordenadas de luz. Vuelve a poner Internet en marcha en solitario o con hasta 5 amigos.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5577160/b19e2c9249d5a8d1128f0ebe8ed2453cdb7bb6ce/header.jpg?t=1796917156",
+        "type": "game",
+        "shortDescriptionEn": "Every cable in the world has ended up in one giant heap on a data center floor. Pull them free, plug them in and watch the mess turn into neat rows of light. Bring the internet back alone or with up to 5 friends.",
+        "score": 0
+      },
+      {
         "id": "steam:5303380",
         "appid": "5303380",
         "source": "steam",
@@ -1980,7 +1950,7 @@
         "reviewSummary": null,
         "reviewPct": null,
         "reviewCount": 0,
-        "popularityRank": 19,
+        "popularityRank": 16,
         "developers": [
           "nbbangsoft"
         ],
@@ -2011,7 +1981,7 @@
         "reviewSummary": null,
         "reviewPct": null,
         "reviewCount": 0,
-        "popularityRank": 20,
+        "popularityRank": 17,
         "developers": [
           "DNN Interactive"
         ],
@@ -2043,7 +2013,7 @@
         "reviewSummary": null,
         "reviewPct": null,
         "reviewCount": 0,
-        "popularityRank": 22,
+        "popularityRank": 18,
         "developers": [
           "KungFolio"
         ],
@@ -2075,7 +2045,7 @@
         "reviewSummary": null,
         "reviewPct": null,
         "reviewCount": 0,
-        "popularityRank": 23,
+        "popularityRank": 19,
         "developers": [
           "Eliary Games"
         ],
@@ -2091,24 +2061,56 @@
         "type": "game",
         "shortDescriptionEn": "A relaxing single-player sorting game where you restore 30 hand-crafted color gradients by finding the perfect spot for each piece! Pick up, sort and place over 6,000 mosaic pieces of all shapes and colors, earn money, unlock helpful upgrades, and watch your messy gallery slowly come to life!",
         "score": 0
+      },
+      {
+        "id": "steam:5598710",
+        "appid": "5598710",
+        "source": "steam",
+        "name": "Million Layer Gift Simulator",
+        "url": "https://store.steampowered.com/app/5598710/",
+        "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5598710/98de131d8c2c80d360aa1d1f59fe3db369d57ce9/header.jpg?t=1795684715",
+        "releaseDate": "2026-12-14",
+        "releaseText": "14 Dec, 2026",
+        "price": null,
+        "discount": 0,
+        "reviewSummary": null,
+        "reviewPct": null,
+        "reviewCount": 0,
+        "popularityRank": 20,
+        "developers": [
+          "Muffin"
+        ],
+        "publishers": [
+          "Muffin"
+        ],
+        "genres": [
+          "Casual",
+          "Indie",
+          "Simuladores"
+        ],
+        "shortDescription": "A giant gift with 1,000,000 layers of wrapping paper. Peel it strip by strip, sell the paper, and buy better tools, from nail clippers to a leaf blower. Play alone or with up to 4 friends. What’s inside? There’s only one way to find out.",
+        "headerImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5598710/98de131d8c2c80d360aa1d1f59fe3db369d57ce9/header.jpg?t=1795684715",
+        "type": "game",
+        "shortDescriptionEn": "A giant gift with 1,000,000 layers of wrapping paper. Peel it strip by strip, sell the paper, and buy better tools, from nail clippers to a leaf blower. Play alone or with up to 4 friends. What’s inside? There’s only one way to find out.",
+        "score": 0
       }
     ]
   },
   "itch": {
     "newThisWeek": [
       {
-        "id": "itch:ajaxdoesshit.itch.io/muppet",
+        "id": "itch:chang24.itch.io/welcomehome-once-upon-a-time",
         "source": "itch",
-        "name": "M.U.P.P.E.T",
-        "url": "https://ajaxdoesshit.itch.io/muppet",
-        "image": "https://img.itch.zone/aW1nLzMyNjM1NDk0LmdpZg==/original/OuuWGI.gif",
+        "name": "WelcomeHome: Once Upon a Time",
+        "url": "https://chang24.itch.io/welcomehome-once-upon-a-time",
+        "image": "https://img.itch.zone/aW1nLzMyODkyNjk1LnBuZw==/315x250%23c/vrUIDV.png",
         "releaseDate": null,
-        "createdDate": "2026-11-21",
-        "updatedDate": "2026-11-28",
-        "price": "Gratis",
-        "shortDescription": "Always Theirs",
-        "developer": "ajaxdoesshit",
-        "platforms": "yes"
+        "createdDate": "2026-11-27",
+        "updatedDate": "2026-12-12",
+        "price": "$1.00",
+        "shortDescription": "Tựa game Otome lấy cảm hứng từ truyện cổ tích Nàng tiên cá.",
+        "developer": "chang24",
+        "platforms": "yes yes yes"
       },
       {
         "id": "itch:kalelreturns89.itch.io/x-com-ufo-defense-3d",
@@ -2125,18 +2127,18 @@
         "platforms": "yes yes"
       },
       {
-        "id": "itch:drunk-mantis.itch.io/no-right-answer",
+        "id": "itch:ajaxdoesshit.itch.io/muppet",
         "source": "itch",
-        "name": "No Right Answer-問答無門- [DEMO]",
-        "url": "https://drunk-mantis.itch.io/no-right-answer",
-        "image": "https://img.itch.zone/aW1nLzIxOTc5NDA4LmdpZg==/original/vFTw3M.gif",
+        "name": "M.U.P.P.E.T",
+        "url": "https://ajaxdoesshit.itch.io/muppet",
+        "image": "https://img.itch.zone/aW1nLzMyNjM1NDk0LmdpZg==/original/OuuWGI.gif",
         "releaseDate": null,
-        "createdDate": "2025-06-29",
-        "updatedDate": "2025-09-05",
+        "createdDate": "2026-11-21",
+        "updatedDate": "2026-11-28",
         "price": "Gratis",
-        "shortDescription": "There is no right answer. Only the desire to be understood.",
-        "developer": "drunk-mantis",
-        "platforms": "yes yes"
+        "shortDescription": "Always Theirs",
+        "developer": "ajaxdoesshit",
+        "platforms": "yes"
       },
       {
         "id": "itch:olinkalex.itch.io/christmas-with-father-ben",
@@ -2165,6 +2167,20 @@
         "shortDescription": "A boy's love story in an Earthquake (Educative game of how to approach this kind of emergencies)",
         "developer": "xlyph",
         "platforms": "yes"
+      },
+      {
+        "id": "itch:drunk-mantis.itch.io/no-right-answer",
+        "source": "itch",
+        "name": "No Right Answer-問答無門- [DEMO]",
+        "url": "https://drunk-mantis.itch.io/no-right-answer",
+        "image": "https://img.itch.zone/aW1nLzIxOTc5NDA4LmdpZg==/original/vFTw3M.gif",
+        "releaseDate": null,
+        "createdDate": "2025-06-29",
+        "updatedDate": "2025-09-05",
+        "price": "Gratis",
+        "shortDescription": "There is no right answer. Only the desire to be understood.",
+        "developer": "drunk-mantis",
+        "platforms": "yes yes"
       },
       {
         "id": "itch:danka-dobric.itch.io/long-gone",
@@ -2223,6 +2239,20 @@
         "platforms": "yes"
       },
       {
+        "id": "itch:glowtoxgames.itch.io/skinator",
+        "source": "itch",
+        "name": "SKINATOR - Official Demo",
+        "url": "https://glowtoxgames.itch.io/skinator",
+        "image": "https://img.itch.zone/aW1nLzMzNjgzOTgxLmdpZg==/original/Eewxym.gif",
+        "releaseDate": null,
+        "createdDate": "2026-04-10",
+        "updatedDate": "2026-12-12",
+        "price": "Gratis",
+        "shortDescription": "Harvest body parts. Create brutal combos.",
+        "developer": "glowtoxgames",
+        "platforms": "yes"
+      },
+      {
         "id": "itch:thefoxknocks.itch.io/the-evertree-must-live",
         "source": "itch",
         "name": "The Evertree Must Live",
@@ -2249,20 +2279,6 @@
         "shortDescription": "Catgirly lesbian romcom in a lousy RPG parody world?!",
         "developer": "lezliz",
         "platforms": "yes yes yes"
-      },
-      {
-        "id": "itch:glowtoxgames.itch.io/skinator",
-        "source": "itch",
-        "name": "SKINATOR - Official Demo",
-        "url": "https://glowtoxgames.itch.io/skinator",
-        "image": "https://img.itch.zone/aW1nLzMzNjgzOTgxLmdpZg==/original/Eewxym.gif",
-        "releaseDate": null,
-        "createdDate": "2026-04-10",
-        "updatedDate": "2026-12-11",
-        "price": "Gratis",
-        "shortDescription": "Harvest body parts. Create brutal combos.",
-        "developer": "glowtoxgames",
-        "platforms": "yes"
       },
       {
         "id": "itch:prikarin.itch.io/azure-flame",
@@ -2293,20 +2309,6 @@
         "platforms": "yes"
       },
       {
-        "id": "itch:whoismuzzy.itch.io/tinylogic",
-        "source": "itch",
-        "name": "Tiny Logic",
-        "url": "https://whoismuzzy.itch.io/tinylogic",
-        "image": "https://img.itch.zone/aW1nLzMzMDc1MDAzLnBuZw==/315x250%23c/6oZUIY.png",
-        "releaseDate": null,
-        "createdDate": "2026-10-05",
-        "updatedDate": "2026-11-30",
-        "price": "$9.99",
-        "shortDescription": "Build a computer from transistors up, then make it run DOOM.",
-        "developer": "whoismuzzy",
-        "platforms": "yes yes yes"
-      },
-      {
         "id": "itch:skinhate.itch.io/sorting-order",
         "source": "itch",
         "name": "Sorting Order",
@@ -2318,20 +2320,6 @@
         "price": "Gratis",
         "shortDescription": "Idle/Incremental game about sorting arrays.",
         "developer": "skinhate",
-        "platforms": "yes"
-      },
-      {
-        "id": "itch:jaysgame.itch.io/vanguard-monsters",
-        "source": "itch",
-        "name": "Vanguard Monsters",
-        "url": "https://jaysgame.itch.io/vanguard-monsters",
-        "image": "https://img.itch.zone/aW1nLzEwNDIwMjY4LmdpZg==/original/KFZP3d.gif",
-        "releaseDate": null,
-        "createdDate": "2021-09-16",
-        "updatedDate": "2026-12-07",
-        "price": "Gratis",
-        "shortDescription": "Roguelite autobattler where you train and evolve a party of monsters to repel the invading forces of the Void.",
-        "developer": "jaysgame",
         "platforms": "yes"
       },
       {
@@ -2349,6 +2337,20 @@
         "platforms": "yes"
       },
       {
+        "id": "itch:soodarong.itch.io/twisty-infinity",
+        "source": "itch",
+        "name": "Twisty Infinity",
+        "url": "https://soodarong.itch.io/twisty-infinity",
+        "image": "https://img.itch.zone/aW1nLzMxODQ0MDYwLnBuZw==/315x250%23c/JIiXjC.png",
+        "releaseDate": null,
+        "createdDate": "2026-11-05",
+        "updatedDate": "2026-12-12",
+        "price": "$2.00",
+        "shortDescription": "Buy a twisty puzzle, watch it solve itself, and keep going until the cubes fill the universe.",
+        "developer": "soodarong",
+        "platforms": "yes"
+      },
+      {
         "id": "itch:settefangames.itch.io/digimon-digital-heroes-2-tamers",
         "source": "itch",
         "name": "Digimon: Digital Heroes 2 +Tamers",
@@ -2363,17 +2365,31 @@
         "platforms": "yes yes yes yes"
       },
       {
-        "id": "itch:soodarong.itch.io/twisty-infinity",
+        "id": "itch:jaysgame.itch.io/vanguard-monsters",
         "source": "itch",
-        "name": "Twisty Infinity",
-        "url": "https://soodarong.itch.io/twisty-infinity",
-        "image": "https://img.itch.zone/aW1nLzMxODQ0MDYwLnBuZw==/315x250%23c/JIiXjC.png",
+        "name": "Vanguard Monsters",
+        "url": "https://jaysgame.itch.io/vanguard-monsters",
+        "image": "https://img.itch.zone/aW1nLzEwNDIwMjY4LmdpZg==/original/KFZP3d.gif",
         "releaseDate": null,
-        "createdDate": "2026-11-05",
-        "updatedDate": "2026-12-11",
-        "price": "$2.00",
-        "shortDescription": "Buy a twisty puzzle, watch it solve itself, and keep going until the cubes fill the universe.",
-        "developer": "soodarong",
+        "createdDate": "2021-09-16",
+        "updatedDate": "2026-12-07",
+        "price": "Gratis",
+        "shortDescription": "Roguelite autobattler where you train and evolve a party of monsters to repel the invading forces of the Void.",
+        "developer": "jaysgame",
+        "platforms": "yes"
+      },
+      {
+        "id": "itch:genomeia-project.itch.io/genomeia",
+        "source": "itch",
+        "name": "Genomeia",
+        "url": "https://genomeia-project.itch.io/genomeia",
+        "image": "https://img.itch.zone/aW1nLzMzNDM3MDk3LmdpZg==/original/XiD%2BWd.gif",
+        "releaseDate": null,
+        "createdDate": "2026-05-07",
+        "updatedDate": "2026-12-09",
+        "price": "Gratis",
+        "shortDescription": "Bio sim where you design organisms with unique behaviors and watch them interact, survive and evolve game",
+        "developer": "genomeia-project",
         "platforms": "yes"
       },
       {
@@ -2391,20 +2407,6 @@
         "platforms": "yes yes yes yes"
       },
       {
-        "id": "itch:genomeia-project.itch.io/genomeia",
-        "source": "itch",
-        "name": "Genomeia",
-        "url": "https://genomeia-project.itch.io/genomeia",
-        "image": "https://img.itch.zone/aW1nLzMzNDM3MDk3LmdpZg==/original/XiD%2BWd.gif",
-        "releaseDate": null,
-        "createdDate": "2026-05-07",
-        "updatedDate": "2026-12-09",
-        "price": "Gratis",
-        "shortDescription": "Bio sim where you design organisms with unique behaviors and watch them interact, survive and evolve game",
-        "developer": "genomeia-project",
-        "platforms": "yes"
-      },
-      {
         "id": "itch:mtp-games.itch.io/shelfwatcher-the-naughty-list",
         "source": "itch",
         "name": "Shelfwatcher: The Naughty List",
@@ -2419,17 +2421,73 @@
         "platforms": "yes"
       },
       {
-        "id": "itch:whisper-game.itch.io/dead-weight",
+        "id": "itch:43mz21.itch.io/my-happy-hospital-stay",
         "source": "itch",
-        "name": "Dead Weight",
-        "url": "https://whisper-game.itch.io/dead-weight",
-        "image": "https://img.itch.zone/aW1nLzg1MzgzNjcucG5n/315x250%23c/ZwX690.png",
+        "name": "楽しい入院生活！ / My Happy Hospital Stay!",
+        "url": "https://43mz21.itch.io/my-happy-hospital-stay",
+        "image": "https://img.itch.zone/aW1nLzMzNzYxNzMzLnBuZw==/315x250%23c/T6B4AY.png",
         "releaseDate": null,
-        "createdDate": "2022-03-30",
-        "updatedDate": "2026-12-10",
+        "createdDate": "2026-12-09",
+        "updatedDate": "2026-12-12",
         "price": "Gratis",
+        "shortDescription": "カロガドの非公式二次創作ノベルゲーム。 An unofficial Calogado fan game.",
+        "developer": "43mz21",
+        "platforms": "yes yes yes"
+      },
+      {
+        "id": "itch:revolutionarygames.itch.io/thrive",
+        "source": "itch",
+        "name": "Thrive",
+        "url": "https://revolutionarygames.itch.io/thrive",
+        "image": "https://img.itch.zone/aW1nLzcyMzc1NTAucG5n/315x250%23c/f8W%2Bby.png",
+        "releaseDate": null,
+        "createdDate": "2021-10-01",
+        "updatedDate": "2025-12-17",
+        "price": "$4.99",
+        "shortDescription": "An open source game about evolution",
+        "developer": "revolutionarygames",
+        "platforms": "yes yes yes"
+      },
+      {
+        "id": "itch:net-official.itch.io/pe26",
+        "source": "itch",
+        "name": "PilotError26 [EarlyAccess]",
+        "url": "https://net-official.itch.io/pe26",
+        "image": "https://img.itch.zone/aW1nLzMzNTc5MzIxLnBuZw==/315x250%23c/GFkU4%2F.png",
+        "releaseDate": null,
+        "createdDate": "2026-12-06",
+        "updatedDate": "2026-12-12",
+        "price": "$3.99",
         "shortDescription": "",
-        "developer": "whisper-game",
+        "developer": "net-official",
+        "platforms": ""
+      },
+      {
+        "id": "itch:2druin.itch.io/clean-the-carpet",
+        "source": "itch",
+        "name": "Clean the Carpet",
+        "url": "https://2druin.itch.io/clean-the-carpet",
+        "image": "https://img.itch.zone/aW1nLzMzNzE3NDEwLnBuZw==/315x250%23c/FuBc8p.png",
+        "releaseDate": null,
+        "createdDate": "2026-12-08",
+        "updatedDate": "2026-12-12",
+        "price": "Gratis",
+        "shortDescription": "Start with a toothbrush, trade dust for better gear, and clean one ridiculously long carpet",
+        "developer": "2druin",
+        "platforms": "yes"
+      },
+      {
+        "id": "itch:datlc.itch.io/the-last-court",
+        "source": "itch",
+        "name": "The Last Court: A Dragon Age Adaptation",
+        "url": "https://datlc.itch.io/the-last-court",
+        "image": "https://img.itch.zone/aW1nLzI2NTAwMjQwLnBuZw==/315x250%23c/mpkblq.png",
+        "releaseDate": null,
+        "createdDate": "2025-08-22",
+        "updatedDate": "2026-12-11",
+        "price": "Gratis",
+        "shortDescription": "You are the ruler of Serault, an eccentric fiefdom at the farthest ends of Orlais.",
+        "developer": "datlc",
         "platforms": "yes"
       },
       {
@@ -2447,74 +2505,18 @@
         "platforms": ""
       },
       {
-        "id": "itch:xiaonur.itch.io/amoris",
+        "id": "itch:intiti.itch.io/super-idle-chess",
         "source": "itch",
-        "name": "Amoris",
-        "url": "https://xiaonur.itch.io/amoris",
-        "image": "https://img.itch.zone/aW1nLzI5Njk1MDg0LnBuZw==/315x250%23c/eKzVmg.png",
+        "name": "Super Idle Chess",
+        "url": "https://intiti.itch.io/super-idle-chess",
+        "image": "https://img.itch.zone/aW1nLzMzNTc2Njg1LmpwZw==/315x250%23c/EeK1Ht.jpg",
         "releaseDate": null,
-        "createdDate": "2026-09-01",
-        "updatedDate": "2026-12-07",
+        "createdDate": "2026-12-09",
+        "updatedDate": "2026-12-12",
         "price": "Gratis",
-        "shortDescription": "A horror game about a sister who wants to save her brother, Camilo.",
-        "developer": "xiaonur",
+        "shortDescription": "Incremental Cozy Game",
+        "developer": "intiti",
         "platforms": "yes"
-      },
-      {
-        "id": "itch:2druin.itch.io/clean-the-carpet",
-        "source": "itch",
-        "name": "Clean the Carpet",
-        "url": "https://2druin.itch.io/clean-the-carpet",
-        "image": "https://img.itch.zone/aW1nLzMzNTY4MjY0LnBuZw==/315x250%23c/mZgXxf.png",
-        "releaseDate": null,
-        "createdDate": "2026-12-08",
-        "updatedDate": "2026-12-09",
-        "price": "Gratis",
-        "shortDescription": "Start with a toothbrush, trade dust for better gear, and clean one ridiculously long carpet",
-        "developer": "2druin",
-        "platforms": "yes"
-      },
-      {
-        "id": "itch:grecoproductions.itch.io/love-you-please",
-        "source": "itch",
-        "name": "Love You, Please",
-        "url": "https://grecoproductions.itch.io/love-you-please",
-        "image": "https://img.itch.zone/aW1nLzI3MDU5NjcxLnBuZw==/315x250%23c/FjhduZ.png",
-        "releaseDate": null,
-        "createdDate": "2026-05-03",
-        "updatedDate": "2026-12-06",
-        "price": "Gratis",
-        "shortDescription": "After trying everyhting to escape your so called husband, youve decided to try something new. Gaining his trust.",
-        "developer": "grecoproductions",
-        "platforms": "yes yes yes"
-      },
-      {
-        "id": "itch:crystalgameworks.itch.io/harlequinade",
-        "source": "itch",
-        "name": "Harlequinade [Demo]",
-        "url": "https://crystalgameworks.itch.io/harlequinade",
-        "image": "https://img.itch.zone/aW1nLzMxNDkwOTMxLmpwZw==/315x250%23c/sdAsE6.jpg",
-        "releaseDate": null,
-        "createdDate": "2026-06-19",
-        "updatedDate": "2026-12-04",
-        "price": "Gratis",
-        "shortDescription": "escape a timelooping carnival with the help of some clowns",
-        "developer": "crystalgameworks",
-        "platforms": "yes"
-      },
-      {
-        "id": "itch:masterinc.itch.io/flow-fire",
-        "source": "itch",
-        "name": "FLOW FIRE",
-        "url": "https://masterinc.itch.io/flow-fire",
-        "image": "https://img.itch.zone/aW1nLzMzNjI3MjU0LmdpZg==/original/4EoOyw.gif",
-        "releaseDate": null,
-        "createdDate": "2026-10-13",
-        "updatedDate": "2026-12-10",
-        "price": "Gratis",
-        "shortDescription": "Raw bodycam CQB with real ragdoll physics and gore. Built for 4 GB RAM, no graphics card. Free demo for Windows & Linux.",
-        "developer": "masterinc",
-        "platforms": "yes yes"
       },
       {
         "id": "itch:honeybunny-of.itch.io/teachersbeach-dlc",
@@ -2531,6 +2533,34 @@
         "platforms": "yes yes yes yes"
       },
       {
+        "id": "itch:whisper-game.itch.io/dead-weight",
+        "source": "itch",
+        "name": "Dead Weight",
+        "url": "https://whisper-game.itch.io/dead-weight",
+        "image": "https://img.itch.zone/aW1nLzg1MzgzNjcucG5n/315x250%23c/ZwX690.png",
+        "releaseDate": null,
+        "createdDate": "2022-03-30",
+        "updatedDate": "2026-12-10",
+        "price": "Gratis",
+        "shortDescription": "",
+        "developer": "whisper-game",
+        "platforms": "yes"
+      },
+      {
+        "id": "itch:okhhen.itch.io/tiny-worlds-under-glass",
+        "source": "itch",
+        "name": "Tiny Worlds Under Glass",
+        "url": "https://okhhen.itch.io/tiny-worlds-under-glass",
+        "image": "https://img.itch.zone/aW1nLzMzNjAxMTI2LnBuZw==/315x250%23c/ReRjtX.png",
+        "releaseDate": null,
+        "createdDate": "2026-12-10",
+        "updatedDate": "2026-12-10",
+        "price": "Gratis",
+        "shortDescription": "A cozy pixel-art idle game about growing tiny glass worlds, one leaf at a time.",
+        "developer": "okhhen",
+        "platforms": "yes"
+      },
+      {
         "id": "itch:beryl8027.itch.io/kemogemo",
         "source": "itch",
         "name": "KemoGemo!",
@@ -2538,66 +2568,38 @@
         "image": "https://img.itch.zone/aW1nLzMzNDUyMTM5LnBuZw==/315x250%23c/Ifye13.png",
         "releaseDate": null,
         "createdDate": "2026-09-03",
-        "updatedDate": "2026-12-08",
+        "updatedDate": "2026-12-12",
         "price": "Gratis",
         "shortDescription": "This is a puzzle game where you combine and upgrade items to advance your character's level.",
         "developer": "beryl8027",
         "platforms": "yes"
       },
       {
-        "id": "itch:kokokori.itch.io/junks",
+        "id": "itch:xiaonur.itch.io/amoris",
         "source": "itch",
-        "name": "JunkMech Corporate Wars",
-        "url": "https://kokokori.itch.io/junks",
-        "image": "https://img.itch.zone/aW1nLzMzMzcyNTY2LmpwZw==/315x250%23c/qLDXoe.jpg",
+        "name": "Amoris",
+        "url": "https://xiaonur.itch.io/amoris",
+        "image": "https://img.itch.zone/aW1nLzI5Njk1MDg0LnBuZw==/315x250%23c/eKzVmg.png",
         "releaseDate": null,
-        "createdDate": "2026-10-08",
-        "updatedDate": "2026-12-10",
+        "createdDate": "2026-09-01",
+        "updatedDate": "2026-12-07",
         "price": "Gratis",
-        "shortDescription": "機体を部位から組み立てて戦う、オンラインのロボット TPS（無料）",
-        "developer": "kokokori",
-        "platforms": "yes yes"
-      },
-      {
-        "id": "itch:graveyard-team.itch.io/dead-plate-table-for-one",
-        "source": "itch",
-        "name": "Dead Plate: Table for One",
-        "url": "https://graveyard-team.itch.io/dead-plate-table-for-one",
-        "image": "https://img.itch.zone/aW1nLzMzMDAxMjA2LnBuZw==/315x250%23c/djAbdE.png",
-        "releaseDate": null,
-        "createdDate": "2026-11-29",
-        "updatedDate": "2026-12-11",
-        "price": "Gratis",
-        "shortDescription": "A fan-made continue of one of the endings of Dead Plate.",
-        "developer": "graveyard-team",
-        "platforms": "yes yes"
-      },
-      {
-        "id": "itch:ninetiesgames.itch.io/sheep-goes-boom-demo",
-        "source": "itch",
-        "name": "Sheep Goes Boom! - Demo v0.5",
-        "url": "https://ninetiesgames.itch.io/sheep-goes-boom-demo",
-        "image": "https://img.itch.zone/aW1nLzMzNTE3NDQ5LnBuZw==/315x250%23c/75Xaak.png",
-        "releaseDate": null,
-        "createdDate": "2026-09-09",
-        "updatedDate": "2026-12-11",
-        "price": "Gratis",
-        "shortDescription": "A satirical incremental : Sheep Goes Boom! demo v0.5 is about blasting conformity though sheep's explosions",
-        "developer": "ninetiesgames",
+        "shortDescription": "A horror game about a sister who wants to save her brother, Camilo.",
+        "developer": "xiaonur",
         "platforms": "yes"
       },
       {
-        "id": "itch:snowbat.itch.io/krisper-the-impostor",
+        "id": "itch:masterinc.itch.io/flow-fire",
         "source": "itch",
-        "name": "Imposter 3D: online horror",
-        "url": "https://snowbat.itch.io/krisper-the-impostor",
-        "image": "https://img.itch.zone/aW1nLzEzMTA0OTAyLnBuZw==/315x250%23c/qtlJXC.png",
+        "name": "FLOW FIRE",
+        "url": "https://masterinc.itch.io/flow-fire",
+        "image": "https://img.itch.zone/aW1nLzMzNzY1MjI0LnBuZw==/315x250%23c/ZnIK4G.png",
         "releaseDate": null,
-        "createdDate": "2021-10-08",
-        "updatedDate": "2026-12-09",
+        "createdDate": "2026-10-13",
+        "updatedDate": "2026-12-12",
         "price": "Gratis",
-        "shortDescription": "There is an traitor among us, save astronauts and complete tasks solo or online",
-        "developer": "snowbat",
+        "shortDescription": "Free offline bodycam FPS for Windows and Linux. Try One Take in Shoot House or face zombies in Offices.",
+        "developer": "masterinc",
         "platforms": "yes yes"
       }
     ],
@@ -2616,7 +2618,7 @@
         "developer": "coolom-games",
         "platforms": "yes",
         "rating": 5,
-        "ratingCount": 1517,
+        "ratingCount": 1518,
         "genres": [
           "Visual Novel",
           "Interactive Fiction"
@@ -2729,7 +2731,7 @@
         "developer": "polycube2",
         "platforms": "yes yes",
         "rating": 4.9,
-        "ratingCount": 533,
+        "ratingCount": 535,
         "genres": [
           "Shooter"
         ],
@@ -2756,7 +2758,7 @@
         "developer": "oliver-kuso",
         "platforms": "yes",
         "rating": 4.8,
-        "ratingCount": 759,
+        "ratingCount": 779,
         "genres": [
           "Simulation"
         ],
@@ -2784,7 +2786,7 @@
         "developer": "noelcody",
         "platforms": "yes",
         "rating": 4.9,
-        "ratingCount": 250,
+        "ratingCount": 256,
         "genres": [
           "Platformer"
         ],
@@ -2812,7 +2814,7 @@
         "developer": "strimps-kitchen",
         "platforms": "yes",
         "rating": 4.9,
-        "ratingCount": 248,
+        "ratingCount": 250,
         "genres": [
           "Simulation"
         ],
@@ -2896,7 +2898,7 @@
         "developer": "meganekun-e",
         "platforms": "yes yes yes yes",
         "rating": 4.9,
-        "ratingCount": 165,
+        "ratingCount": 173,
         "genres": [
           "Visual Novel",
           "Adventure"
@@ -2912,30 +2914,34 @@
         "author": "meganekun_e"
       },
       {
-        "id": "itch:noelcody.itch.io/petal-quest",
+        "id": "itch:count10.itch.io/undercard",
         "source": "itch",
-        "name": "Petal Quest",
-        "url": "https://noelcody.itch.io/petal-quest",
-        "image": "https://img.itch.zone/aW1nLzE5MzAwNTExLmdpZg==/original/Ph0XFZ.gif",
+        "name": "Undercard Physics Boxing",
+        "url": "https://count10.itch.io/undercard",
+        "image": "https://img.itch.zone/aW1nLzMwODkyMDk5LnBuZw==/315x250%23c/TSeBCb.png",
         "releaseDate": null,
-        "createdDate": "2025-01-07",
-        "updatedDate": "2026-12-02",
+        "createdDate": "2026-10-05",
+        "updatedDate": "2026-12-08",
         "price": "Gratis",
-        "shortDescription": "A game of discovery with light puzzles (PICO-8).",
-        "developer": "noelcody",
+        "shortDescription": "Physics boxing where every punch is a real collision.",
+        "developer": "count10",
         "platforms": "yes",
-        "rating": 4.8,
-        "ratingCount": 239,
+        "rating": 4.9,
+        "ratingCount": 147,
         "genres": [
-          "Adventure",
-          "Puzzle"
+          "Fighting",
+          "Action",
+          "Sports"
         ],
         "tags": [
-          "PICO-8",
-          "Short",
-          "Top-Down"
+          "boxing",
+          "Choices Matter",
+          "Controller",
+          "Multiplayer",
+          "Physics",
+          "PvP"
         ],
-        "author": "Noel Cody"
+        "author": "COUNT10"
       }
     ],
     "newAndPopular": [
@@ -2961,7 +2967,7 @@
         "image": "https://img.itch.zone/aW1nLzMzNjgzOTgxLmdpZg==/original/Eewxym.gif",
         "releaseDate": null,
         "createdDate": "2026-04-10",
-        "updatedDate": "2026-12-11",
+        "updatedDate": "2026-12-12",
         "price": "Gratis",
         "shortDescription": "Harvest body parts. Create brutal combos.",
         "developer": "glowtoxgames",
@@ -2982,6 +2988,34 @@
         "platforms": "yes yes yes"
       },
       {
+        "id": "itch:baltverge.itch.io/skillwarz",
+        "source": "itch",
+        "name": "SkillWarz",
+        "url": "https://baltverge.itch.io/skillwarz",
+        "image": "https://img.itch.zone/aW1nLzIzMjI0NTYyLnBuZw==/315x250%23c/U%2F7UWe.png",
+        "releaseDate": null,
+        "createdDate": "2018-06-05",
+        "updatedDate": "2026-12-12",
+        "price": "Gratis",
+        "shortDescription": "",
+        "developer": "baltverge",
+        "platforms": "yes"
+      },
+      {
+        "id": "itch:revolutionarygames.itch.io/thrive",
+        "source": "itch",
+        "name": "Thrive",
+        "url": "https://revolutionarygames.itch.io/thrive",
+        "image": "https://img.itch.zone/aW1nLzcyMzc1NTAucG5n/315x250%23c/f8W%2Bby.png",
+        "releaseDate": null,
+        "createdDate": "2021-10-01",
+        "updatedDate": "2025-12-17",
+        "price": "$4.99",
+        "shortDescription": "An open source game about evolution",
+        "developer": "revolutionarygames",
+        "platforms": "yes yes yes"
+      },
+      {
         "id": "itch:notsospecialgames.itch.io/grandfathers-estate",
         "source": "itch",
         "name": "Generations Deep [DEMO]",
@@ -2994,6 +3028,20 @@
         "shortDescription": "Grandfather made some zombies. Again.",
         "developer": "notsospecialgames",
         "platforms": "yes yes"
+      },
+      {
+        "id": "itch:chang24.itch.io/welcomehome-once-upon-a-time",
+        "source": "itch",
+        "name": "WelcomeHome: Once Upon a Time",
+        "url": "https://chang24.itch.io/welcomehome-once-upon-a-time",
+        "image": "https://img.itch.zone/aW1nLzMyODkyNjk1LnBuZw==/315x250%23c/vrUIDV.png",
+        "releaseDate": null,
+        "createdDate": "2026-11-27",
+        "updatedDate": "2026-12-12",
+        "price": "$1.00",
+        "shortDescription": "Tựa game Otome lấy cảm hứng từ truyện cổ tích Nàng tiên cá.",
+        "developer": "chang24",
+        "platforms": "yes yes yes"
       },
       {
         "id": "itch:xlyph.itch.io/love-is-everywhere",
@@ -3010,6 +3058,20 @@
         "platforms": "yes"
       },
       {
+        "id": "itch:kalelreturns89.itch.io/x-com-ufo-defense-3d",
+        "source": "itch",
+        "name": "X-COM: UFO Defense 3D",
+        "url": "https://kalelreturns89.itch.io/x-com-ufo-defense-3d",
+        "image": "https://img.itch.zone/aW1nLzMyODIwMjQyLnBuZw==/315x250%23c/yCTEia.png",
+        "releaseDate": null,
+        "createdDate": "2026-11-25",
+        "updatedDate": "2026-11-25",
+        "price": "Gratis",
+        "shortDescription": "Lead your squad, stop the terror missions, and fight X-COM's classic battles in full 3D. Same battles, a whole new view!",
+        "developer": "kalelreturns89",
+        "platforms": "yes yes"
+      },
+      {
         "id": "itch:joystickventures.itch.io/candlewood",
         "source": "itch",
         "name": "Dark Cards of Candlewood",
@@ -3024,18 +3086,32 @@
         "platforms": "yes"
       },
       {
-        "id": "itch:kalelreturns89.itch.io/x-com-ufo-defense-3d",
+        "id": "itch:barhe.itch.io/move-the-mountain-with-a-spoon",
         "source": "itch",
-        "name": "X-COM: UFO Defense 3D",
-        "url": "https://kalelreturns89.itch.io/x-com-ufo-defense-3d",
-        "image": "https://img.itch.zone/aW1nLzMyODIwMjQyLnBuZw==/315x250%23c/yCTEia.png",
+        "name": "Move the Mountain with a Spoon",
+        "url": "https://barhe.itch.io/move-the-mountain-with-a-spoon",
+        "image": "https://img.itch.zone/aW1nLzMyNDMzOTM0LnBuZw==/315x250%23c/CM6EfA.png",
         "releaseDate": null,
-        "createdDate": "2026-11-25",
-        "updatedDate": "2026-11-25",
+        "createdDate": "2026-10-16",
+        "updatedDate": "2026-12-12",
+        "price": "$1.99",
+        "shortDescription": "56 million litres of mountain. One teaspoon. Move it.",
+        "developer": "barhe",
+        "platforms": "yes"
+      },
+      {
+        "id": "itch:soberanart.itch.io/mythos-last-summer",
+        "source": "itch",
+        "name": "MYTHOS LAST SUMMER (DEMO)",
+        "url": "https://soberanart.itch.io/mythos-last-summer",
+        "image": "https://img.itch.zone/aW1nLzMzNDY4NDEyLmpwZw==/315x250%23c/wmRY5v.jpg",
+        "releaseDate": null,
+        "createdDate": "2026-07-27",
+        "updatedDate": "2026-12-11",
         "price": "Gratis",
-        "shortDescription": "Lead your squad, stop the terror missions, and fight X-COM's classic battles in full 3D. Same battles, a whole new view!",
-        "developer": "kalelreturns89",
-        "platforms": "yes yes"
+        "shortDescription": "An inclusive psychological romance and mystery visual novel set at a monster camp.",
+        "developer": "soberanart",
+        "platforms": "yes"
       },
       {
         "id": "itch:weswaregames.itch.io/hamburger-hill",
@@ -3066,20 +3142,6 @@
         "platforms": "yes"
       },
       {
-        "id": "itch:tiny-shiny-things.itch.io/jelly-brawl",
-        "source": "itch",
-        "name": "Jelly Brawl",
-        "url": "https://tiny-shiny-things.itch.io/jelly-brawl",
-        "image": "https://img.itch.zone/aW1nLzc3MTk0NzYucG5n/315x250%23c/z%2FeJ7P.png",
-        "releaseDate": null,
-        "createdDate": "2020-03-28",
-        "updatedDate": "2026-12-10",
-        "price": "$9.99",
-        "shortDescription": "Make a mess and fight alone or against friends for freedom from a mad king as you wrestle to be the last jelly standing!",
-        "developer": "tiny-shiny-things",
-        "platforms": "yes yes yes"
-      },
-      {
         "id": "itch:ajaxdoesshit.itch.io/muppet",
         "source": "itch",
         "name": "M.U.P.P.E.T",
@@ -3092,6 +3154,34 @@
         "shortDescription": "Always Theirs",
         "developer": "ajaxdoesshit",
         "platforms": "yes"
+      },
+      {
+        "id": "itch:43mz21.itch.io/my-happy-hospital-stay",
+        "source": "itch",
+        "name": "楽しい入院生活！ / My Happy Hospital Stay!",
+        "url": "https://43mz21.itch.io/my-happy-hospital-stay",
+        "image": "https://img.itch.zone/aW1nLzMzNzYxNzMzLnBuZw==/315x250%23c/T6B4AY.png",
+        "releaseDate": null,
+        "createdDate": "2026-12-09",
+        "updatedDate": "2026-12-12",
+        "price": "Gratis",
+        "shortDescription": "カロガドの非公式二次創作ノベルゲーム。 An unofficial Calogado fan game.",
+        "developer": "43mz21",
+        "platforms": "yes yes yes"
+      },
+      {
+        "id": "itch:tiny-shiny-things.itch.io/jelly-brawl",
+        "source": "itch",
+        "name": "Jelly Brawl",
+        "url": "https://tiny-shiny-things.itch.io/jelly-brawl",
+        "image": "https://img.itch.zone/aW1nLzc3MTk0NzYucG5n/315x250%23c/z%2FeJ7P.png",
+        "releaseDate": null,
+        "createdDate": "2020-03-28",
+        "updatedDate": "2026-12-10",
+        "price": "$9.99",
+        "shortDescription": "Make a mess and fight alone or against friends for freedom from a mad king as you wrestle to be the last jelly standing!",
+        "developer": "tiny-shiny-things",
+        "platforms": "yes yes yes"
       },
       {
         "id": "itch:datlc.itch.io/the-last-court",
@@ -3108,6 +3198,20 @@
         "platforms": "yes"
       },
       {
+        "id": "itch:soodarong.itch.io/twisty-infinity",
+        "source": "itch",
+        "name": "Twisty Infinity",
+        "url": "https://soodarong.itch.io/twisty-infinity",
+        "image": "https://img.itch.zone/aW1nLzMxODQ0MDYwLnBuZw==/315x250%23c/JIiXjC.png",
+        "releaseDate": null,
+        "createdDate": "2026-11-05",
+        "updatedDate": "2026-12-12",
+        "price": "$2.00",
+        "shortDescription": "Buy a twisty puzzle, watch it solve itself, and keep going until the cubes fill the universe.",
+        "developer": "soodarong",
+        "platforms": "yes"
+      },
+      {
         "id": "itch:galaxytrail.itch.io/petal-crash-2",
         "source": "itch",
         "name": "Petal Crash 2",
@@ -3120,20 +3224,6 @@
         "shortDescription": "The freshest in arcade puzzle action blossoms again!",
         "developer": "galaxytrail",
         "platforms": "yes yes"
-      },
-      {
-        "id": "itch:soodarong.itch.io/twisty-infinity",
-        "source": "itch",
-        "name": "Twisty Infinity",
-        "url": "https://soodarong.itch.io/twisty-infinity",
-        "image": "https://img.itch.zone/aW1nLzMxODQ0MDYwLnBuZw==/315x250%23c/JIiXjC.png",
-        "releaseDate": null,
-        "createdDate": "2026-11-05",
-        "updatedDate": "2026-12-11",
-        "price": "$2.00",
-        "shortDescription": "Buy a twisty puzzle, watch it solve itself, and keep going until the cubes fill the universe.",
-        "developer": "soodarong",
-        "platforms": "yes"
       },
       {
         "id": "itch:thefoxknocks.itch.io/the-evertree-must-live",
@@ -3206,34 +3296,6 @@
         "platforms": "yes"
       },
       {
-        "id": "itch:43mz21.itch.io/my-happy-hospital-stay",
-        "source": "itch",
-        "name": "楽しい入院生活！ / My Happy Hospital Stay!",
-        "url": "https://43mz21.itch.io/my-happy-hospital-stay",
-        "image": "https://img.itch.zone/aW1nLzMzNTgyMjczLmpwZw==/315x250%23c/8hpNvq.jpg",
-        "releaseDate": null,
-        "createdDate": "2026-12-09",
-        "updatedDate": "2026-12-11",
-        "price": "Gratis",
-        "shortDescription": "カロガドの非公式二次創作ノベルゲーム。 An unofficial Calogado fan game.",
-        "developer": "43mz21",
-        "platforms": "yes yes"
-      },
-      {
-        "id": "itch:defenceforce.itch.io/encounter",
-        "source": "itch",
-        "name": "Encounter: A 8-Bit Noir Adventure...",
-        "url": "https://defenceforce.itch.io/encounter",
-        "image": "https://img.itch.zone/aW1nLzI0MzMwMTA1LnBuZw==/315x250%23c/aO3hLF.png",
-        "releaseDate": null,
-        "createdDate": "2024-05-23",
-        "updatedDate": "2025-12-28",
-        "price": "$2.99",
-        "shortDescription": "A young girl has been kidnapped, you have two hours to find and free her.",
-        "developer": "defenceforce",
-        "platforms": "yes yes"
-      },
-      {
         "id": "itch:demonward.itch.io/aquatics",
         "source": "itch",
         "name": "AQUATICS   ~    🐟｡˚○",
@@ -3246,6 +3308,34 @@
         "shortDescription": "An island full of aquatic monster girls!",
         "developer": "demonward",
         "platforms": "yes yes yes yes"
+      },
+      {
+        "id": "itch:defenceforce.itch.io/encounter",
+        "source": "itch",
+        "name": "Encounter: A 8-Bit Noir Adventure...",
+        "url": "https://defenceforce.itch.io/encounter",
+        "image": "https://img.itch.zone/aW1nLzI0MzMwMTA1LnBuZw==/315x250%23c/aO3hLF.png",
+        "releaseDate": null,
+        "createdDate": "2024-05-23",
+        "updatedDate": "2026-12-12",
+        "price": "$2.99",
+        "shortDescription": "A young girl has been kidnapped, you have two hours to find and free her.",
+        "developer": "defenceforce",
+        "platforms": "yes yes"
+      },
+      {
+        "id": "itch:singularitylabs.itch.io/space-hostel-escape",
+        "source": "itch",
+        "name": "Space Hostel Escape",
+        "url": "https://singularitylabs.itch.io/space-hostel-escape",
+        "image": "https://img.itch.zone/aW1nLzMzNzI4OTA2LnBuZw==/315x250%23c/bfQbcy.png",
+        "releaseDate": null,
+        "createdDate": "2026-12-12",
+        "updatedDate": "2026-12-12",
+        "price": "Gratis",
+        "shortDescription": "Your roommate ate your pod card. Chase him through a space hostel full of very strange guests and escape.",
+        "developer": "singularitylabs",
+        "platforms": "yes"
       },
       {
         "id": "itch:coolom-games.itch.io/pocketmulator",
@@ -3262,6 +3352,20 @@
         "platforms": "yes yes yes yes"
       },
       {
+        "id": "itch:quantumgames-studio.itch.io/forest-nothing",
+        "source": "itch",
+        "name": "Forest Nothing",
+        "url": "https://quantumgames-studio.itch.io/forest-nothing",
+        "image": "https://img.itch.zone/aW1nLzMzNjMyOTgyLnBuZw==/315x250%23c/jfaJpT.png",
+        "releaseDate": null,
+        "createdDate": "2026-07-03",
+        "updatedDate": "2026-12-11",
+        "price": "Gratis",
+        "shortDescription": "",
+        "developer": "quantumgames-studio",
+        "platforms": "yes"
+      },
+      {
         "id": "itch:prikarin.itch.io/azure-flame",
         "source": "itch",
         "name": "Azure Flame",
@@ -3273,20 +3377,6 @@
         "price": "Gratis",
         "shortDescription": "A pair of lovers struggle with the societal pressures, traditions and discriminations of the draconic species.",
         "developer": "prikarin",
-        "platforms": "yes yes yes"
-      },
-      {
-        "id": "itch:lezliz.itch.io/catgirly-romantic-parody-gayme",
-        "source": "itch",
-        "name": "Catgirly Romantic Parody Gayme",
-        "url": "https://lezliz.itch.io/catgirly-romantic-parody-gayme",
-        "image": "https://img.itch.zone/aW1nLzMzMzAwODY1LnBuZw==/315x250%23c/jYsAfe.png",
-        "releaseDate": null,
-        "createdDate": "2024-11-29",
-        "updatedDate": "2026-12-04",
-        "price": "$4.84",
-        "shortDescription": "Catgirly lesbian romcom in a lousy RPG parody world?!",
-        "developer": "lezliz",
         "platforms": "yes yes yes"
       },
       {
@@ -3304,6 +3394,20 @@
         "platforms": "yes"
       },
       {
+        "id": "itch:lezliz.itch.io/catgirly-romantic-parody-gayme",
+        "source": "itch",
+        "name": "Catgirly Romantic Parody Gayme",
+        "url": "https://lezliz.itch.io/catgirly-romantic-parody-gayme",
+        "image": "https://img.itch.zone/aW1nLzMzMzAwODY1LnBuZw==/315x250%23c/jYsAfe.png",
+        "releaseDate": null,
+        "createdDate": "2024-11-29",
+        "updatedDate": "2026-12-04",
+        "price": "$4.84",
+        "shortDescription": "Catgirly lesbian romcom in a lousy RPG parody world?!",
+        "developer": "lezliz",
+        "platforms": "yes yes yes"
+      },
+      {
         "id": "itch:mayaristudio.itch.io/side-hustle",
         "source": "itch",
         "name": "Side Hustle",
@@ -3318,129 +3422,31 @@
         "platforms": ""
       },
       {
-        "id": "itch:quantumgames-studio.itch.io/forest-nothing",
+        "id": "itch:probanana7.itch.io/nathanrun",
         "source": "itch",
-        "name": "Forest Nothing",
-        "url": "https://quantumgames-studio.itch.io/forest-nothing",
-        "image": "https://img.itch.zone/aW1nLzMzNjMyOTgyLnBuZw==/315x250%23c/jfaJpT.png",
+        "name": "Nathan Run",
+        "url": "https://probanana7.itch.io/nathanrun",
+        "image": "https://img.itch.zone/aW1nLzMyMzk0OTQ0LnBuZw==/315x250%23c/0Mr88i.png",
         "releaseDate": null,
-        "createdDate": "2026-07-03",
-        "updatedDate": "2026-12-11",
+        "createdDate": "2025-08-11",
+        "updatedDate": "2026-12-12",
         "price": "Gratis",
         "shortDescription": "",
-        "developer": "quantumgames-studio",
-        "platforms": "yes"
-      },
-      {
-        "id": "itch:whoismuzzy.itch.io/tinylogic",
-        "source": "itch",
-        "name": "Tiny Logic",
-        "url": "https://whoismuzzy.itch.io/tinylogic",
-        "image": "https://img.itch.zone/aW1nLzMzMDc1MDAzLnBuZw==/315x250%23c/6oZUIY.png",
-        "releaseDate": null,
-        "createdDate": "2026-10-05",
-        "updatedDate": "2026-11-30",
-        "price": "$9.99",
-        "shortDescription": "Build a computer from transistors up, then make it run DOOM.",
-        "developer": "whoismuzzy",
-        "platforms": "yes yes yes"
-      },
-      {
-        "id": "itch:bezdelie.itch.io/tuman-command",
-        "source": "itch",
-        "name": "Tuman: Command",
-        "url": "https://bezdelie.itch.io/tuman-command",
-        "image": "https://img.itch.zone/aW1nLzMwNjMzNjY5LmpwZw==/315x250%23c/bzIdMf.jpg",
-        "releaseDate": null,
-        "createdDate": "2026-10-07",
-        "updatedDate": "2026-12-09",
-        "price": "Gratis",
-        "shortDescription": "Real-time strategy on the map of Ukraine, 2022. Fronts, supply, trenches, AI and LAN play",
-        "developer": "bezdelie",
+        "developer": "probanana7",
         "platforms": "yes yes"
       },
       {
-        "id": "itch:solarprotagonist.itch.io/white-wolf-wedding",
+        "id": "itch:magnum6000.itch.io/shelter-no7",
         "source": "itch",
-        "name": "White Wolf Wedding",
-        "url": "https://solarprotagonist.itch.io/white-wolf-wedding",
-        "image": "https://img.itch.zone/aW1nLzMyODI3ODQ1LnBuZw==/315x250%23c/S1WnN7.png",
+        "name": "SHELTER NO.7 - 地下シェルターサバイバル",
+        "url": "https://magnum6000.itch.io/shelter-no7",
+        "image": "https://img.itch.zone/aW1nLzMzNjg4NzU3LnBuZw==/315x250%23c/pSvQqz.png",
         "releaseDate": null,
-        "createdDate": "2026-11-07",
-        "updatedDate": "2026-11-28",
+        "createdDate": "2026-12-11",
+        "updatedDate": "2026-12-12",
         "price": "Gratis",
-        "shortDescription": "An unwanted wedding is crashed by a familiar odd-eyed Wolfkin knight.",
-        "developer": "solarprotagonist",
-        "platforms": "yes yes yes"
-      },
-      {
-        "id": "itch:psytronik.itch.io/icon64-xmasdemo26",
-        "source": "itch",
-        "name": "ICON64 Christmas C64 Demo 2026 [FREE!]",
-        "url": "https://psytronik.itch.io/icon64-xmasdemo26",
-        "image": "https://img.itch.zone/aW1nLzMzMjgzOTQ5LmdpZg==/original/sLrw3p.gif",
-        "releaseDate": null,
-        "createdDate": "2026-12-03",
-        "updatedDate": "2026-12-04",
-        "price": "Gratis",
-        "shortDescription": "A festive animated Christmas card for your C64 from the ICON64 team!",
-        "developer": "psytronik",
-        "platforms": ""
-      },
-      {
-        "id": "itch:viniflores.itch.io/my-own-hero-party",
-        "source": "itch",
-        "name": "My Own Hero Party",
-        "url": "https://viniflores.itch.io/my-own-hero-party",
-        "image": "https://img.itch.zone/aW1nLzI3ODgxNjgyLnBuZw==/315x250%23c/%2FJVQRH.png",
-        "releaseDate": null,
-        "createdDate": "2026-06-15",
-        "updatedDate": "2026-06-15",
-        "price": "Gratis",
-        "shortDescription": "A party-building casual incremental game clear room-based dungeons, gather gold, and grow your upgrades.",
-        "developer": "viniflores",
-        "platforms": "yes"
-      },
-      {
-        "id": "itch:masonyaboi.itch.io/human-kinetics",
-        "source": "itch",
-        "name": "Human Kinetics.",
-        "url": "https://masonyaboi.itch.io/human-kinetics",
-        "image": "https://img.itch.zone/aW1nLzMwNTQ2Mzc3LnBuZw==/315x250%23c/ZdTV8W.png",
-        "releaseDate": null,
-        "createdDate": "2026-10-04",
-        "updatedDate": "2026-12-09",
-        "price": "Gratis",
-        "shortDescription": "A Ragdoll Physics Sim.",
-        "developer": "masonyaboi",
-        "platforms": "yes"
-      },
-      {
-        "id": "itch:charliesgames.itch.io/bullet-candy",
-        "source": "itch",
-        "name": "Bullet Candy",
-        "url": "https://charliesgames.itch.io/bullet-candy",
-        "image": "https://img.itch.zone/aW1nLzMwMjY4NzA2LnBuZw==/315x250%23c/81w8OJ.png",
-        "releaseDate": null,
-        "createdDate": "2015-02-11",
-        "updatedDate": "2026-09-30",
-        "price": "$2.49",
-        "shortDescription": "Bullet Candy",
-        "developer": "charliesgames",
-        "platforms": "yes yes yes"
-      },
-      {
-        "id": "itch:solroo.itch.io/foxes-heads-tails",
-        "source": "itch",
-        "name": "✨Foxes: Heads & Tails✨",
-        "url": "https://solroo.itch.io/foxes-heads-tails",
-        "image": "https://img.itch.zone/aW1nLzMzNTY5MTkwLmdpZg==/original/FzyGvO.gif",
-        "releaseDate": null,
-        "createdDate": "2025-01-18",
-        "updatedDate": "2026-12-11",
-        "price": "Gratis",
-        "shortDescription": "A foxy coinflip simulator, try to get the most foxes!",
-        "developer": "solroo",
+        "shortDescription": "地下シェルターで100日を生き延びろ。救助は本当に来るのだろうか。",
+        "developer": "magnum6000",
         "platforms": "yes"
       }
     ]
